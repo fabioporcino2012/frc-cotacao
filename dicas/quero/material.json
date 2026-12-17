@@ -1,0 +1,81 @@
+{
+ "slug": "quero",
+ "publicado": true,
+ "indexar": true,
+ "campanha": "eu",
+ "palavra": "EU",
+ "clickup": "17tya5144qk",
+ "material": "Quero",
+ "titulo": "Quero",
+ "titulo_seo": "Quero | Florida Rental Car",
+ "descricao": "5 CARTER'S PRA GARIMPAR EM ORLANDO!",
+ "resumo": "5 CARTER'S PRA GARIMPAR EM ORLANDO!",
+ "conferido_em": "2026-12-17",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Quero",
+  "credito": "Freeholdman12, CC BY 4.0"
+ },
+ "gratis": 2,
+ "itens": [
+  {
+   "titulo": "Winter Garden Village",
+   "foto": "fotos/01.jpg",
+   "credito": "Freeholdman12, CC BY 4.0",
+   "quando": "",
+   "local": "Winter Garden Village",
+   "endereco": "3049 Daniels Rd, Winter Garden, FL 34787",
+   "texto": ""
+  },
+  {
+   "titulo": "The Crosslands — Kissimmee",
+   "foto": "fotos/02.jpg",
+   "credito": "State Archives of Florida, Florida Memory, Public domain",
+   "quando": "",
+   "local": "The Crosslands — Kissimmee",
+   "endereco": "616 Centerview Blvd, Kissimmee, FL 34741",
+   "texto": ""
+  },
+  {
+   "titulo": "Waterford Lakes",
+   "foto": "fotos/03.jpg",
+   "credito": "WLCA1985, CC BY-SA 4.0",
+   "quando": "",
+   "local": "Waterford Lakes",
+   "endereco": "679 N Alafaya Trail, Orlando, FL 32828",
+   "texto": ""
+  },
+  {
+   "titulo": "Lake Buena Vista Factory Stores",
+   "foto": "fotos/04.jpg",
+   "credito": "Miosotis Jade, CC BY-SA 4.0",
+   "quando": "",
+   "local": "Lake Buena Vista Factory Stores",
+   "endereco": "15501 State Road 535, Orlando, FL 32821",
+   "texto": ""
+  },
+  {
+   "titulo": "Orlando Outlet Marketplace — Clearance",
+   "foto": "fotos/05.jpg",
+   "credito": "qwesy qwesy, CC BY 3.0",
+   "quando": "",
+   "local": "Orlando Outlet Marketplace — Clearance",
+   "endereco": "5269 International Dr, Orlando, FL 32819",
+   "texto": ""
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia Quero?",
+   "r": "O guia traz 5 lugares: Winter Garden Village, The Crosslands — Kissimmee, Waterford Lakes, Lake Buena Vista Factory Stores, Orlando Outlet Marketplace — Clearance. Cada um com o endereço e o link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "O que preciso saber antes de ir?",
+   "r": "Dica: comece por Winter Garden, Crosslands ou Waterford se quiser fugir dos outlets mais turísticos. O movimento e os estoques variam conforme o dia."
+  }
+ ]
+}
