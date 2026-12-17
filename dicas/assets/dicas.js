@@ -10,7 +10,7 @@
     else if(p==='1'){d=d.slice(0,10);fone.value=d.length<4?d:'('+d.slice(0,3)+') '+(d.length>6?d.slice(3,6)+'-'+d.slice(6):d.slice(3))}
     else fone.value=d.slice(0,15);
   }
-  function exemplo(){fone.placeholder=ddi.value==='55'?'(11) 98765-4321':ddi.value==='1'?'(407) 555-0182':'código do país + número'}
+  function exemplo(){fone.placeholder=ddi.value==='55'?'(11) 99812-4577':ddi.value==='1'?'(407) 555-0182':'código do país + número'}
   fone.addEventListener('input',mascara);ddi.addEventListener('change',function(){mascara();exemplo()});exemplo();
   function obvio(n){
     if(/^(\d)\1+$/.test(n))return true;
@@ -22,7 +22,7 @@
     var d=so(raw);
     if(!d)return {erro:'Digite o seu WhatsApp, é por ele que o guia chega.'};
     if(p==='55'){
-      if(d.length!==11)return {erro:'O celular do Brasil tem DDD + 9 dígitos. Exemplo: (11) 98765-4321.'};
+      if(d.length!==11)return {erro:'O celular do Brasil tem DDD + 9 dígitos. Exemplo: (11) 99812-4577.'};
       if(!/^[1-9][1-9]/.test(d))return {erro:'Esse DDD não existe. Confere os dois primeiros números?'};
       if(d.charAt(2)!=='9')return {erro:'O celular do Brasil começa com 9 depois do DDD. Confere o número?'};
       if(obvio(d.slice(3))||obvio(d.slice(2)))return {erro:'Esse número parece não existir. Confere para o guia chegar certinho?'};
