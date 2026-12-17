@@ -1,0 +1,81 @@
+{
+ "slug": "5-passeios-pra-conhecer-alem-dos-parques-em-orlando",
+ "publicado": true,
+ "indexar": true,
+ "campanha": "passeio",
+ "palavra": "PASSEIO",
+ "clickup": "17tya518kn1",
+ "material": "5 passeios pra conhecer além dos parques em Orlando",
+ "titulo": "5 passeios pra conhecer além dos parques em Orlando",
+ "titulo_seo": "5 passeios pra conhecer além dos parques em Orlando | Florida Rental Car",
+ "descricao": "Guia gratuito em português com 5 lugares, endereço e link do Google Maps.",
+ "resumo": "5 lugares para colocar no roteiro, com endereço e mapa.",
+ "conferido_em": "2026-12-17",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "5 passeios pra conhecer além dos parques em Orlando",
+  "credito": "Cwolfsheep at English Wikipedia, CC BY-SA 3.0"
+ },
+ "gratis": 2,
+ "itens": [
+  {
+   "titulo": "Lake Eola Park",
+   "foto": "fotos/01.jpg",
+   "credito": "Cwolfsheep at English Wikipedia, CC BY-SA 3.0",
+   "quando": "",
+   "local": "Lake Eola Park",
+   "endereco": "512 E Washington St, Orlando, FL 32801",
+   "texto": "Lago, caminhada e pedalinhos."
+  },
+  {
+   "titulo": "Leu Gardens",
+   "foto": "fotos/02.jpg",
+   "credito": "(Ebyabe), CC BY 2.5",
+   "quando": "",
+   "local": "Leu Gardens",
+   "endereco": "1920 N Forest Ave, Orlando, FL 32803",
+   "texto": "Jardim botânico perfeito pra fotos."
+  },
+  {
+   "titulo": "Scenic Boat Tour",
+   "foto": "fotos/03.jpg",
+   "credito": "Vivianeq, CC BY 3.0",
+   "quando": "",
+   "local": "Scenic Boat Tour",
+   "endereco": "312 E Morse Blvd, Winter Park, FL 32789",
+   "texto": "Passeio de barco pelos lagos."
+  },
+  {
+   "titulo": "Kraft Azalea Garden",
+   "foto": "fotos/04.jpg",
+   "credito": "Vivianeq, CC BY 3.0",
+   "quando": "",
+   "local": "Kraft Azalea Garden",
+   "endereco": "1365 Alabama Dr, Winter Park, FL 32789",
+   "texto": "Jardim tranquilo à beira do lago."
+  },
+  {
+   "titulo": "Park Avenue",
+   "foto": "fotos/05.jpg",
+   "credito": "Ebyabe, CC BY-SA 3.0",
+   "quando": "",
+   "local": "Park Avenue",
+   "endereco": "Winter Park, FL 32789",
+   "texto": "Lojas, cafés e restaurantes charmosos."
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia 5 passeios pra conhecer além dos parques em Orlando?",
+   "r": "O guia traz 5 lugares: Lake Eola Park, Leu Gardens, Scenic Boat Tour, Kraft Azalea Garden, Park Avenue. Cada um com o endereço e o link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "O que preciso saber antes de ir?",
+   "r": "Alguns passeios são gratuitos e outros são pagos. Confira horários e valores antes de ir!"
+  }
+ ]
+}
