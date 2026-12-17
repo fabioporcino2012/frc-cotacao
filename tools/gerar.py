@@ -5,7 +5,7 @@ Uso:
   python3 -I tools/gerar.py                 # páginas + central /dicas/ + modelo
   python3 -I tools/gerar.py --pdf <slug>    # também refaz dicas/<slug>/guia.pdf (precisa do Google Chrome)
 """
-import html, json, os, pathlib, shutil, subprocess, sys, tempfile, urllib.parse
+import html, json, os, pathlib, re, shutil, subprocess, sys, tempfile, urllib.parse
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 D = RAIZ / "dicas"
@@ -284,6 +284,9 @@ def main():
         m = json.loads(f.read_text(encoding="utf-8"))
         if not m.get("publicado"):
             continue
+        # tarefa 19993 (achado 5): o slug vira caminho de saída; só aceita o nome da própria pasta, em minúsculas
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", str(m.get("slug", ""))) or m["slug"] != f.parent.name:
+            sys.exit(f"slug inválido em {f}: {m.get('slug')!r} (precisa ser igual ao nome da pasta, só a-z, 0-9 e hífen)")
         (f.parent / "index.html").write_text(pagina(m), encoding="utf-8")
         materiais.append(m)
     materiais.sort(key=lambda m: m["conferido_em"], reverse=True)
