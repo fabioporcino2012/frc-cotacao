@@ -2,7 +2,7 @@
 """Lê o ClickUp do Marketing (lista Gestão | Conteúdos) e cria dicas/<slug>/ para cada post com
 "AUTOMAÇÃO | PALAVRA-CHAVE: X" que traga o material escrito. Depois rode tools/gerar.py --pdf <slug>.
 
-Uso: CT=<token> python3 -I tools/clickup_material.py [--tarefa <id>] [--max 2]
+Uso: frc-cofre-exec SUPABASE_SERVICE_ROLE_KEY SRK -- python3 -I tools/clickup_material.py [--tarefa <id>] [--max 2]
 Imprime uma linha JSON por página criada: {"slug","tarefa","palavra","titulo"}. Nunca refaz página que já existe.
 """
 import json, os, pathlib, re, shutil, sys, time, unicodedata, urllib.parse, urllib.request
@@ -10,16 +10,9 @@ from datetime import date
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 D = RAIZ / "dicas"
-LISTA = "901324642383"
-DIAS = 21  # só posts mexidos nas últimas 3 semanas
 RESERVA = ("natal-orlando/fotos/filme.jpg", "Miosotis Jade, CC BY-SA 4.0")
 EMOJI = re.compile("[\U0001F000-\U0001FFFF☀-➿⬀-⯿⏩-⏺️‍]")
 END = re.compile(r"(\b\d{1,6}\s+.+,\s*FL(\s+\d{5})?\b)|(,\s*FL\s+\d{5}\b)")
-
-
-def api(p):
-    r = urllib.request.Request("https://api.clickup.com/api/v2/" + p, headers={"Authorization": os.environ["CT"]})
-    return json.load(urllib.request.urlopen(r, timeout=40))
 
 
 def limpa(s):
@@ -131,17 +124,11 @@ def criar(t, x):
 def main():
     maximo = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 2
     feitas = {json.loads(f.read_text()).get("clickup") for f in D.glob("*/material.json")}
+    u = "https://abjzskmxfcqsxcoybsdg.supabase.co/functions/v1/frc-dicas-clickup"
     if "--tarefa" in sys.argv:
-        tarefas = [api("task/" + sys.argv[sys.argv.index("--tarefa") + 1])]
-    else:
-        desde = int((time.time() - DIAS * 86400) * 1000)
-        tarefas, pg = [], 0
-        while pg < 15:
-            r = api(f"list/{LISTA}/task?include_closed=true&date_updated_gt={desde}&page={pg}")
-            tarefas += r["tasks"]
-            if r.get("last_page", True) or not r["tasks"]:
-                break
-            pg += 1
+        u += "?tarefa=" + urllib.parse.quote(sys.argv[sys.argv.index("--tarefa") + 1])
+    r = urllib.request.Request(u, headers={"Authorization": "Bearer " + os.environ["SRK"]})
+    tarefas = json.load(urllib.request.urlopen(r, timeout=120))
     n = 0
     for t in tarefas:
         if n >= maximo:
