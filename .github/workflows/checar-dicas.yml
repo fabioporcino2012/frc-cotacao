@@ -1,0 +1,10 @@
+name: checar-dicas
+on:
+  pull_request:
+    branches: [gh-pages]
+jobs:
+  checar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -I tools/checar_paginas.py
