@@ -122,7 +122,7 @@ def pagina(m, teste=False):
 <div>
 <form class="caixa" id="lead" method="post" novalidate>
 <p class="rotulo">Grátis, na hora</p>
-<h2>Receba o {e(m['material'])}</h2>
+<h2>Receba o guia completo</h2>
 <p class="sub">Faça o cadastro: o guia completo abre aqui na tela e o PDF chega no seu WhatsApp.</p>
 <label class="campo" for="nome">Seu nome</label><input id="nome" type="text" autocomplete="given-name" required>
 <label class="campo" for="fone">Seu WhatsApp</label>
