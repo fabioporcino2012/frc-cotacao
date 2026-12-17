@@ -137,6 +137,7 @@ $('lead').addEventListener('submit',function(e){
  if(!mes){err.textContent='Escolha a data aproximada da viagem.';return}
  if(!$('ok').checked){err.textContent='Marque a caixa para receber o guia, dicas e ofertas.';return}
  var phone=(raw.charAt(0)==='+')?dig:((dig.length<=11)?'55'+dig:dig);
+ if(/\/modelo-post(\.html)?$/.test(location.pathname)){liberar();return} // o modelo em si não envia lead
  var id=uid(),btn=$('btn');btn.disabled=true;btn.textContent='Enviando...';
  var done=false;function fim(){if(done)return;done=true;
   try{fbq('track','Lead',{content_name:POST.leadLabel,content_category:POST.utm_campaign},{eventID:id});}catch(_){}
