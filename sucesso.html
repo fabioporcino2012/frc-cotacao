@@ -4,37 +4,42 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Pagamento Confirmado 🎉 – Florida Rental Car</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600&family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
   *{margin:0;padding:0;box-sizing:border-box;}
-  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-    background:#111b21;color:#e9edef;min-height:100dvh;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-    padding:24px;text-align:center;}
-  .icon{font-size:72px;margin-bottom:16px;animation:pop .5s ease;}
-  @keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
-  h1{color:#25d366;font-size:1.6rem;margin-bottom:8px;}
-  p{color:#8696a0;font-size:15px;line-height:1.6;max-width:320px;margin:0 auto 24px;}
-  .card{background:#1f2c34;border-radius:14px;padding:20px;max-width:340px;width:100%;margin-bottom:20px;}
-  .card p{color:#e9edef;font-size:14px;text-align:left;margin:0;}
-  .card p+p{margin-top:8px;}
-  .btn{display:block;background:#25d366;color:#111;font-weight:800;font-size:16px;
-    padding:16px;border-radius:12px;text-decoration:none;max-width:340px;width:100%;margin:0 auto;}
-  .btn:active{opacity:.85;}
-  .frc{font-size:12px;color:#3a4a56;margin-top:24px;}
+  body{font-family:'Source Sans 3',system-ui,sans-serif;font-size:17px;line-height:1.55;background:#f4f4f4;color:#212130;min-height:100dvh;display:flex;flex-direction:column;}
+  .topo,.pe{background:#fff;padding:14px 20px;}
+  .topo{border-bottom:1px solid #dedee3;}
+  .pe{border-top:1px solid #dedee3;color:#666674;font-size:14px;margin-top:auto;}
+  .col{max-width:560px;margin:0 auto;}
+  .topo img{height:30px;width:auto;display:block;}
+  .pe img{height:24px;width:auto;display:block;margin-bottom:8px;}
+  main{width:100%;max-width:560px;margin:28px auto;padding:0 16px;}
+  .caixa{background:#fff;border-radius:18px;padding:26px 20px;text-align:center;box-shadow:0 22px 70px rgba(24,24,38,.10);}
+  .icon{width:64px;height:64px;border-radius:50%;background:#e8f4ee;color:#16724f;font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;}
+  h1{font-family:'Sora',system-ui,sans-serif;font-weight:600;color:#171722;font-size:26px;line-height:1.25;margin-bottom:8px;}
+  .intro{color:#666674;margin-bottom:20px;}
+  .intro strong{color:#212130;}
+  .card{border:1px solid #dedee3;border-radius:18px;padding:18px 16px;margin-bottom:20px;text-align:left;}
+  .card p+p{margin-top:6px;}
+  .card[hidden]{display:none;}
+  .btn{display:block;background:#e32104;color:#fff;font-weight:600;font-size:17px;padding:16px 19px;border-radius:10px;text-decoration:none;width:100%;box-shadow:0 9px 22px rgba(227,33,4,.18);}
+  .btn:active{background:#b61905;}
 </style>
 </head>
 <body>
-<div class="icon">🎉</div>
+<header class="topo"><div class="col"><img src="/dicas/assets/logo-frc.png" alt="Florida Rental Car"></div></header>
+<main><div class="caixa">
+<div class="icon">✓</div>
 <h1>Pagamento Confirmado!</h1>
-<p>Sua reserva foi recebida com sucesso. Nossa equipe vai entrar em contato no seu WhatsApp em até <strong style="color:#25d366">30 minutos</strong>.</p>
-
-<div class="card" id="details">
-  <p>🏎️ Carregando detalhes...</p>
-</div>
-
-<a href="https://wa.link/8x8bbz" class="btn">💬 Falar com a equipe agora</a>
-
-<p class="frc">Florida Rental Car © 2026</p>
+<p class="intro">Sua reserva foi recebida com sucesso. Nossa equipe vai entrar em contato no seu WhatsApp em até <strong>30 minutos</strong>.</p>
+<div class="card" id="details" hidden></div>
+<a href="https://wa.link/8x8bbz" class="btn">Falar com a gente no WhatsApp</a>
+</div></main>
+<footer class="pe"><div class="col"><img src="/dicas/assets/logo-frc.png" alt="">Florida Rental Car · 7502 S Orange Blossom Trl, Orlando, FL 32809<br>WhatsApp +1 (407) 458-6695 · © 2026</div></footer>
 
 <script>
 const q = new URLSearchParams(window.location.search);
@@ -50,6 +55,7 @@ if (cotacaoId) {
     const pDate = c.pickup_date ? new Date(c.pickup_date).toLocaleDateString('pt-BR') : '?';
     const rDate = c.return_date ? new Date(c.return_date).toLocaleDateString('pt-BR') : '?';
     const total = c.total_brl_com_desconto || c.total_brl || (c.total_usd * 5.8);
+    document.getElementById('details').hidden = false;
     document.getElementById('details').innerHTML = `
       <p>👤 ${c.nome || 'Cliente'}</p>
       <p>🚗 ${c.vehicle_nome || ''}</p>
