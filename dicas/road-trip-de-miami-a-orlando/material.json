@@ -1,0 +1,81 @@
+{
+ "slug": "road-trip-de-miami-a-orlando",
+ "publicado": true,
+ "indexar": true,
+ "campanha": "rota",
+ "palavra": "ROTA",
+ "clickup": "17tya518knb",
+ "material": "Road trip de Miami a Orlando",
+ "titulo": "Road trip de Miami a Orlando",
+ "titulo_seo": "Road trip de Miami a Orlando | Florida Rental Car",
+ "descricao": "Aqui estão as 4 paradas pra você aproveitar o caminho:",
+ "resumo": "Aqui estão as 4 paradas pra você aproveitar o caminho:",
+ "conferido_em": "2026-12-17",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Road trip de Miami a Orlando",
+  "credito": "KeanoManu, CC BY-SA 4.0"
+ },
+ "gratis": 2,
+ "itens": [
+  {
+   "titulo": "Fort Lauderdale",
+   "foto": "fotos/01.jpg",
+   "credito": "KeanoManu, CC BY-SA 4.0",
+   "quando": "40 min de Miami",
+   "local": "Fort Lauderdale",
+   "endereco": "Fort Lauderdale, Florida",
+   "texto": "Las Olas Boulevard, canais e praias."
+  },
+  {
+   "titulo": "Palm Beach",
+   "foto": "fotos/02.jpg",
+   "credito": "Quintin Soloviev, CC BY 4.0",
+   "quando": "1h de Fort Lauderdale",
+   "local": "Palm Beach",
+   "endereco": "Palm Beach, Florida",
+   "texto": "Worth Avenue, mansões e praias lindas."
+  },
+  {
+   "titulo": "Vero Beach",
+   "foto": "fotos/03.jpg",
+   "credito": "Kiran891, CC BY-SA 4.0",
+   "quando": "1h40 de Palm Beach",
+   "local": "Vero Beach",
+   "endereco": "Vero Beach, Florida",
+   "texto": "Praias tranquilas e ótima parada pra almoçar."
+  },
+  {
+   "titulo": "Cocoa Beach",
+   "foto": "fotos/04.jpg",
+   "credito": "Connor J Williams, CC BY 2.0",
+   "quando": "1h30 de Vero Beach",
+   "local": "Cocoa Beach",
+   "endereco": "Cocoa Beach, Florida",
+   "texto": "Praia, surfe e região do Kennedy Space Center."
+  },
+  {
+   "titulo": "Orlando",
+   "foto": "fotos/05.jpg",
+   "credito": "Quintin Soloviev, CC BY 4.0",
+   "quando": "1h de Cocoa Beach",
+   "local": "Orlando",
+   "endereco": "Orlando, Florida",
+   "texto": ""
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia Road trip de Miami a Orlando?",
+   "r": "O guia traz 5 lugares: Fort Lauderdale, Palm Beach, Vero Beach, Cocoa Beach, Orlando. Cada um com o endereço e o link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "O que preciso saber antes de ir?",
+   "r": "Reserve o dia inteiro! São aproximadamente 5h50 dirigindo, sem contar passeios e paradas. Os tempos variam com o trânsito, e os trechos próximos ao mar podem demorar mais."
+  }
+ ]
+}
