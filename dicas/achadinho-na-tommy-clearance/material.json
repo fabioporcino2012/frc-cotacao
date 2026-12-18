@@ -1,7 +1,7 @@
 {
  "slug": "achadinho-na-tommy-clearance",
- "publicado": true,
- "indexar": true,
+ "publicado": false,
+ "indexar": false,
  "campanha": "quero",
  "palavra": "QUERO",
  "clickup": "17tya515tqb",
@@ -50,5 +50,6 @@
    "p": "O que preciso saber antes de ir?",
    "r": "Os preços, modelos e tamanhos variam conforme o estoque. Vale chegar cedo e garimpar!"
   }
- ]
+ ],
+ "retirado": "2026-12-18 T20845: capa era foto de aviso do FBI (busca de imagem errada); refazer com foto real da loja"
 }
