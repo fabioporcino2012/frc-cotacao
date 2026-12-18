@@ -63,7 +63,7 @@ def titulo_valido(titulo, palavra):
 
 
 def extrair(desc):
-    m = re.search(r"AUTOMA[ÇC][ÃA]O\s*\|\s*PALAVRA-CHAVE:\s*\**\s*([^\n*]+)", desc, re.I)
+    m = re.search(r"AUTOMA[ÇC][ÃA]O\s*\|\s*PALAVRA-CHAVE:\s*\**\s*([^\n*]+)\**", desc, re.I)
     if not m:
         return None
     palavra = limpa(m.group(1))
