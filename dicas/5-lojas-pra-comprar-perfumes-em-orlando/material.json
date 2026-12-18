@@ -10,14 +10,14 @@
  "titulo_seo": "5 lojas pra comprar perfumes em Orlando | Florida Rental Car",
  "descricao": "Separei opções pra você encontrar perfumes de marcas famosas pagando menos!",
  "resumo": "Separei opções pra você encontrar perfumes de marcas famosas pagando menos!",
- "conferido_em": "2026-12-18",
+ "conferido_em": "2026-12-17",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "Fachada da loja Perfumania em um shopping, com letreiro e vitrine de perfumes",
-  "credito": "Phillip Pessar, CC BY 2.0",
+  "alt": "Fachada de uma loja Nordstrom Rack com estacionamento",
+  "credito": "Steve Morgan, CC BY-SA 3.0",
   "visao": {
    "aprovada": true,
-   "mostra": "Fachada da loja Perfumania em um shopping, com letreiro e vitrine de perfumes",
+   "mostra": "Fachada de uma loja Nordstrom Rack com estacionamento",
    "conferido_em": "2026-12-18",
    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
   }
@@ -74,19 +74,14 @@
   },
   {
    "titulo": "Fragrance Outlet — International Premium Outlets",
-   "foto": "fotos/04.jpg",
-   "credito": "Miosotis Jade, CC BY-SA 4.0",
+   "foto": "",
+   "credito": "",
    "quando": "",
    "local": "Fragrance Outlet — International Premium Outlets",
    "endereco": "4951 International Dr, Orlando, FL 32819",
    "texto": "",
-   "alt": "Placa do Orlando Premium Outlets com flores",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Placa do Orlando Premium Outlets com flores",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
+   "alt": "",
+   "visao": null
   },
   {
    "titulo": "Macy's — Florida Mall",
