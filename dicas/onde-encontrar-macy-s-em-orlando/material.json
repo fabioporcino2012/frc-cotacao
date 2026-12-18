@@ -1,81 +1,81 @@
 {
- "slug": "onde-encontrar-macy-s-em-orlando",
- "publicado": true,
- "indexar": true,
- "campanha": "quero",
- "palavra": "QUERO",
- "clickup": "17tya5144q2",
- "material": "Onde encontrar macy's em Orlando",
- "titulo": "Onde encontrar macy's em Orlando",
- "titulo_seo": "Onde encontrar macy's em Orlando | Florida Rental Car",
- "descricao": "Separei algumas unidades pra você procurar os kits promocionais de beleza!",
- "resumo": "Separei algumas unidades pra você procurar os kits promocionais de beleza!",
- "conferido_em": "2026-12-17",
- "capa": {
-  "arquivo": "capa.jpg",
-  "alt": "Onde encontrar macy's em Orlando",
-  "credito": "Chris Sampson, CC BY-SA 2.0"
- },
- "gratis": 2,
- "itens": [
-  {
-   "titulo": "Macy's — Florida Mall",
-   "foto": "fotos/01.jpg",
-   "credito": "Chris Sampson, CC BY-SA 2.0",
-   "quando": "",
-   "local": "Macy's — Florida Mall",
-   "endereco": "8001 S Orange Blossom Trl, Orlando, FL 32809",
-   "texto": ""
+  "slug": "onde-encontrar-macy-s-em-orlando",
+  "publicado": true,
+  "indexar": true,
+  "campanha": "quero",
+  "palavra": "QUERO",
+  "clickup": "17tya5144q2",
+  "material": "Onde encontrar macy's em Orlando",
+  "titulo": "Onde encontrar macy's em Orlando",
+  "titulo_seo": "Onde encontrar macy's em Orlando | Florida Rental Car",
+  "descricao": "Separei algumas unidades pra você procurar os kits promocionais de beleza!",
+  "resumo": "Separei algumas unidades pra você procurar os kits promocionais de beleza!",
+  "conferido_em": "2026-12-17",
+  "capa": {
+    "arquivo": "capa.jpg",
+    "alt": "Onde encontrar macy's em Orlando",
+    "credito": "Nielsoncaetanosalmeron, CC BY 4.0"
   },
-  {
-   "titulo": "Macy's — Mall at Millenia",
-   "foto": "fotos/02.jpg",
-   "credito": "Chris Sampson, CC BY-SA 2.0",
-   "quando": "",
-   "local": "Macy's — Mall at Millenia",
-   "endereco": "4298 Millenia Blvd, Orlando, FL 32839",
-   "texto": ""
-  },
-  {
-   "titulo": "Macy's — Winter Garden Village",
-   "foto": "fotos/03.jpg",
-   "credito": "Chris Sampson, CC BY-SA 2.0",
-   "quando": "",
-   "local": "Macy's — Winter Garden Village",
-   "endereco": "3215 Daniels Rd, Winter Garden, FL 34787",
-   "texto": ""
-  },
-  {
-   "titulo": "Macy's — Orlando Fashion Square",
-   "foto": "fotos/04.jpg",
-   "credito": "Chris Sampson, CC BY-SA 2.0",
-   "quando": "",
-   "local": "Macy's — Orlando Fashion Square",
-   "endereco": "3505 E Colonial Dr, Orlando, FL 32803",
-   "texto": ""
-  },
-  {
-   "titulo": "Macy's — Altamonte Mall",
-   "foto": "fotos/05.jpg",
-   "credito": "Chris Sampson, CC BY-SA 2.0",
-   "quando": "",
-   "local": "Macy's — Altamonte Mall",
-   "endereco": "451 E Altamonte Dr, Altamonte Springs, FL 32701",
-   "texto": ""
-  }
- ],
- "faq": [
-  {
-   "p": "O que tem no guia Onde encontrar macy's em Orlando?",
-   "r": "O guia traz 5 lugares: Macy's — Florida Mall, Macy's — Mall at Millenia, Macy's — Winter Garden Village, Macy's — Orlando Fashion Square, Macy's — Altamonte Mall. Cada um com o endereço e o link do Google Maps."
-  },
-  {
-   "p": "O guia é gratuito?",
-   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
-  },
-  {
-   "p": "O que preciso saber antes de ir?",
-   "r": "Os kits e valores podem variar conforme o estoque. Confira a disponibilidade antes de visitar!"
-  }
- ]
+  "gratis": 2,
+  "itens": [
+    {
+      "titulo": "Macy's — Florida Mall",
+      "foto": "fotos/01.jpg",
+      "credito": "Nielsoncaetanosalmeron, CC BY 4.0",
+      "quando": "",
+      "local": "Macy's — Florida Mall",
+      "endereco": "8001 S Orange Blossom Trl, Orlando, FL 32809",
+      "texto": ""
+    },
+    {
+      "titulo": "Macy's — Mall at Millenia",
+      "foto": "fotos/02.jpg",
+      "credito": "Nielsoncaetanosalmeron, CC BY 4.0",
+      "quando": "",
+      "local": "Macy's — Mall at Millenia",
+      "endereco": "4298 Millenia Blvd, Orlando, FL 32839",
+      "texto": ""
+    },
+    {
+      "titulo": "Macy's — Winter Garden Village",
+      "foto": "fotos/03.jpg",
+      "credito": "Nielsoncaetanosalmeron, CC BY 4.0",
+      "quando": "",
+      "local": "Macy's — Winter Garden Village",
+      "endereco": "3215 Daniels Rd, Winter Garden, FL 34787",
+      "texto": ""
+    },
+    {
+      "titulo": "Macy's — Orlando Fashion Square",
+      "foto": "fotos/04.jpg",
+      "credito": "Nielsoncaetanosalmeron, CC BY 4.0",
+      "quando": "",
+      "local": "Macy's — Orlando Fashion Square",
+      "endereco": "3505 E Colonial Dr, Orlando, FL 32803",
+      "texto": ""
+    },
+    {
+      "titulo": "Macy's — Altamonte Mall",
+      "foto": "fotos/05.jpg",
+      "credito": "Nielsoncaetanosalmeron, CC BY 4.0",
+      "quando": "",
+      "local": "Macy's — Altamonte Mall",
+      "endereco": "451 E Altamonte Dr, Altamonte Springs, FL 32701",
+      "texto": ""
+    }
+  ],
+  "faq": [
+    {
+      "p": "O que tem no guia Onde encontrar macy's em Orlando?",
+      "r": "O guia traz 5 lugares: Macy's — Florida Mall, Macy's — Mall at Millenia, Macy's — Winter Garden Village, Macy's — Orlando Fashion Square, Macy's — Altamonte Mall. Cada um com o endereço e o link do Google Maps."
+    },
+    {
+      "p": "O guia é gratuito?",
+      "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+    },
+    {
+      "p": "O que preciso saber antes de ir?",
+      "r": "Os kits e valores podem variar conforme o estoque. Confira a disponibilidade antes de visitar!"
+    }
+  ]
 }
