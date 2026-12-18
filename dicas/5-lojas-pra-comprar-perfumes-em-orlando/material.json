@@ -10,11 +10,17 @@
  "titulo_seo": "5 lojas pra comprar perfumes em Orlando | Florida Rental Car",
  "descricao": "Separei opções pra você encontrar perfumes de marcas famosas pagando menos!",
  "resumo": "Separei opções pra você encontrar perfumes de marcas famosas pagando menos!",
- "conferido_em": "2026-12-17",
+ "conferido_em": "2026-12-18",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "5 lojas pra comprar perfumes em Orlando",
-  "credito": "Miosotis Jade, CC BY-SA 4.0"
+  "alt": "Fachada da loja Perfumania em um shopping, com letreiro e vitrine de perfumes",
+  "credito": "Phillip Pessar, CC BY 2.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fachada da loja Perfumania em um shopping, com letreiro e vitrine de perfumes",
+   "conferido_em": "2026-12-18",
+   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+  }
  },
  "gratis": 2,
  "itens": [
@@ -25,43 +31,78 @@
    "quando": "",
    "local": "Marshalls — Winter Garden Village",
    "endereco": "3349 Daniels Rd, Winter Garden, FL 34787",
-   "texto": ""
+   "texto": "",
+   "alt": "Fachada de uma loja Marshalls com letreiro azul",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Fachada de uma loja Marshalls com letreiro azul",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Ross — Vineland Road",
    "foto": "fotos/02.jpg",
-   "credito": "Unknown authorUnknown author, Public domain",
+   "credito": "Nicholas Eckhart from Elyria, Ohio, United States of America, CC BY 2.0",
    "quando": "",
    "local": "Ross — Vineland Road",
    "endereco": "3231 Vineland Rd, Kissimmee, FL 34746",
-   "texto": ""
+   "texto": "",
+   "alt": "Fachada de uma loja Ross Dress for Less",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Fachada de uma loja Ross Dress for Less",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Nordstrom Rack — Millenia",
    "foto": "fotos/03.jpg",
-   "credito": "Joe Mabel, CC BY-SA 4.0",
+   "credito": "Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0",
    "quando": "",
    "local": "Nordstrom Rack — Millenia",
    "endereco": "4036 Eastgate Dr, Orlando, FL 32839",
-   "texto": ""
+   "texto": "",
+   "alt": "Fachada de uma loja Nordstrom Rack",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Fachada de uma loja Nordstrom Rack",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Fragrance Outlet — International Premium Outlets",
    "foto": "fotos/04.jpg",
-   "credito": "https://www.flickr.com/photos/thedanafiles/, CC BY 2.0",
+   "credito": "Miosotis Jade, CC BY-SA 4.0",
    "quando": "",
    "local": "Fragrance Outlet — International Premium Outlets",
    "endereco": "4951 International Dr, Orlando, FL 32819",
-   "texto": ""
+   "texto": "",
+   "alt": "Placa do Orlando Premium Outlets com flores",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Placa do Orlando Premium Outlets com flores",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Macy's — Florida Mall",
    "foto": "fotos/05.jpg",
-   "credito": "Chris Sampson, CC BY-SA 2.0",
+   "credito": "Chaplin62, CC BY-SA 3.0",
    "quando": "",
    "local": "Macy's — Florida Mall",
    "endereco": "8001 S Orange Blossom Trl, Orlando, FL 32809",
-   "texto": ""
+   "texto": "",
+   "alt": "Entrada do shopping The Florida Mall, com a torre da praça de alimentação e palmeiras",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Entrada do shopping The Florida Mall, com a torre da praça de alimentação e palmeiras",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   }
  ],
  "faq": [
@@ -77,5 +118,9 @@
    "p": "O que preciso saber antes de ir?",
    "r": "Dica: compare preços e confira o tamanho dos frascos! Nas lojas de desconto, o estoque muda bastante."
   }
- ]
+ ],
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-18"
+ }
 }

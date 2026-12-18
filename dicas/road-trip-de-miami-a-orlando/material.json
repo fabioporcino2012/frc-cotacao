@@ -10,11 +10,17 @@
  "titulo_seo": "Road trip de Miami a Orlando | Florida Rental Car",
  "descricao": "Aqui estão as 4 paradas pra você aproveitar o caminho:",
  "resumo": "Aqui estão as 4 paradas pra você aproveitar o caminho:",
- "conferido_em": "2026-12-17",
+ "conferido_em": "2026-12-18",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "Road trip de Miami a Orlando",
-  "credito": "KeanoManu, CC BY-SA 4.0"
+  "alt": "Rodovia Florida's Turnpike com placa de área de serviço e céu azul",
+  "credito": "Benoît Prieur, CC0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Rodovia Florida's Turnpike com placa de área de serviço e céu azul",
+   "conferido_em": "2026-12-18",
+   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+  }
  },
  "gratis": 2,
  "itens": [
@@ -25,7 +31,14 @@
    "quando": "40 min de Miami",
    "local": "Fort Lauderdale",
    "endereco": "Fort Lauderdale, Florida",
-   "texto": "Las Olas Boulevard, canais e praias."
+   "texto": "Las Olas Boulevard, canais e praias.",
+   "alt": "Orla de Fort Lauderdale com iate e prédios ao fundo",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Orla de Fort Lauderdale com iate e prédios ao fundo",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Palm Beach",
@@ -34,7 +47,14 @@
    "quando": "1h de Fort Lauderdale",
    "local": "Palm Beach",
    "endereco": "Palm Beach, Florida",
-   "texto": "Worth Avenue, mansões e praias lindas."
+   "texto": "Worth Avenue, mansões e praias lindas.",
+   "alt": "Vista aérea de Palm Beach com marina e barcos",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Vista aérea de Palm Beach com marina e barcos",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Vero Beach",
@@ -43,7 +63,14 @@
    "quando": "1h40 de Palm Beach",
    "local": "Vero Beach",
    "endereco": "Vero Beach, Florida",
-   "texto": "Praias tranquilas e ótima parada pra almoçar."
+   "texto": "Praias tranquilas e ótima parada pra almoçar.",
+   "alt": "Praia de Vero Beach ao entardecer, com pessoas ao longe e uma pipa",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Praia de Vero Beach ao entardecer, com pessoas ao longe e uma pipa",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Cocoa Beach",
@@ -52,7 +79,14 @@
    "quando": "1h30 de Vero Beach",
    "local": "Cocoa Beach",
    "endereco": "Cocoa Beach, Florida",
-   "texto": "Praia, surfe e região do Kennedy Space Center."
+   "texto": "Praia, surfe e região do Kennedy Space Center.",
+   "alt": "Entrada do Cocoa Beach Pier",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Entrada do Cocoa Beach Pier",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Orlando",
@@ -61,7 +95,14 @@
    "quando": "1h de Cocoa Beach",
    "local": "Orlando",
    "endereco": "Orlando, Florida",
-   "texto": ""
+   "texto": "",
+   "alt": "Horizonte do centro de Orlando visto de cima",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Horizonte do centro de Orlando visto de cima",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   }
  ],
  "faq": [
@@ -77,5 +118,9 @@
    "p": "O que preciso saber antes de ir?",
    "r": "Reserve o dia inteiro! São aproximadamente 5h50 dirigindo, sem contar passeios e paradas. Os tempos variam com o trânsito, e os trechos próximos ao mar podem demorar mais."
   }
- ]
+ ],
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-18"
+ }
 }

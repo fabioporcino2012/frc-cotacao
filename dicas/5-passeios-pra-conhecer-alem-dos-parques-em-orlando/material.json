@@ -10,11 +10,17 @@
  "titulo_seo": "5 passeios pra conhecer além dos parques em Orlando | Florida Rental Car",
  "descricao": "Guia gratuito em português com 5 lugares, endereço e link do Google Maps.",
  "resumo": "5 lugares para colocar no roteiro, com endereço e mapa.",
- "conferido_em": "2026-12-17",
+ "conferido_em": "2026-12-18",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "5 passeios pra conhecer além dos parques em Orlando",
-  "credito": "Cwolfsheep at English Wikipedia, CC BY-SA 3.0"
+  "alt": "Lago Eola Park com o horizonte de Orlando e o chafariz",
+  "credito": "Cwolfsheep at English Wikipedia, CC BY-SA 3.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Lago Eola Park com o horizonte de Orlando e o chafariz",
+   "conferido_em": "2026-12-18",
+   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+  }
  },
  "gratis": 2,
  "itens": [
@@ -25,7 +31,14 @@
    "quando": "",
    "local": "Lake Eola Park",
    "endereco": "512 E Washington St, Orlando, FL 32801",
-   "texto": "Lago, caminhada e pedalinhos."
+   "texto": "Lago, caminhada e pedalinhos.",
+   "alt": "Lago Eola Park com o horizonte de Orlando e o chafariz",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Lago Eola Park com o horizonte de Orlando e o chafariz",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Leu Gardens",
@@ -34,16 +47,30 @@
    "quando": "",
    "local": "Leu Gardens",
    "endereco": "1920 N Forest Ave, Orlando, FL 32803",
-   "texto": "Jardim botânico perfeito pra fotos."
+   "texto": "Jardim botânico perfeito pra fotos.",
+   "alt": "Casa histórica com varanda e jardim no Leu Gardens",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Casa histórica com varanda e jardim no Leu Gardens",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Scenic Boat Tour",
    "foto": "fotos/03.jpg",
-   "credito": "Vivianeq, CC BY 3.0",
+   "credito": "Mike Whaling from Columbus, United States, CC BY-SA 2.0",
    "quando": "",
    "local": "Scenic Boat Tour",
    "endereco": "312 E Morse Blvd, Winter Park, FL 32789",
-   "texto": "Passeio de barco pelos lagos."
+   "texto": "Passeio de barco pelos lagos.",
+   "alt": "Margem do lago com musgo espanhol vista do passeio de barco de Winter Park",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Margem do lago com musgo espanhol vista do passeio de barco de Winter Park",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Kraft Azalea Garden",
@@ -52,7 +79,14 @@
    "quando": "",
    "local": "Kraft Azalea Garden",
    "endereco": "1365 Alabama Dr, Winter Park, FL 32789",
-   "texto": "Jardim tranquilo à beira do lago."
+   "texto": "Jardim tranquilo à beira do lago.",
+   "alt": "Jardim à beira do lago com árvores cobertas de musgo espanhol",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Jardim à beira do lago com árvores cobertas de musgo espanhol",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   },
   {
    "titulo": "Park Avenue",
@@ -61,7 +95,14 @@
    "quando": "",
    "local": "Park Avenue",
    "endereco": "Winter Park, FL 32789",
-   "texto": "Lojas, cafés e restaurantes charmosos."
+   "texto": "Lojas, cafés e restaurantes charmosos.",
+   "alt": "Gramado, calçada e lojas da Park Avenue, em Winter Park",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Gramado, calçada e lojas da Park Avenue, em Winter Park",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   }
   }
  ],
  "faq": [
@@ -77,5 +118,9 @@
    "p": "O que preciso saber antes de ir?",
    "r": "Alguns passeios são gratuitos e outros são pagos. Confira horários e valores antes de ir!"
   }
- ]
+ ],
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-18"
+ }
 }

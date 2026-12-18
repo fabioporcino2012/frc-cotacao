@@ -73,7 +73,8 @@ ORG = {"@type": "Organization", "@id": "https://floridarentalcar.com.br/#org", "
 
 def card(m, it, gratis):
     base = f"/dicas/{m['slug']}/"
-    foto = f'<div class="foto"><img src="{e(base + it["foto"])}" alt="{e(it["titulo"])}" loading="lazy" width="880" height="495"><span class="tag">Grátis</span><span class="cred">Foto: {e(it.get("credito", ""))}</span></div>'
+    foto = (f'<div class="foto"><img src="{e(base + it["foto"])}" alt="{e(it.get("alt") or it["titulo"])}" loading="lazy" width="880" height="495"><span class="tag">Grátis</span>'
+            f'<span class="cred">Foto: {e(it.get("credito", ""))}</span></div>') if it.get("foto") else ""
     partes = []
     if it.get("quando"):
         partes.append(f'<p class="quando">{e(it["quando"])}</p>')
@@ -92,7 +93,8 @@ def card(m, it, gratis):
 
 def travado(m, it):
     base = f"/dicas/{m['slug']}/"
-    return (f'<article class="card trava"><div class="foto"><img src="{e(base + it["foto"])}" alt="" loading="lazy" width="880" height="495"><span class="tag">No guia completo</span></div>'
+    foto = (f'<div class="foto"><img src="{e(base + it["foto"])}" alt="" loading="lazy" width="880" height="495"><span class="tag">No guia completo</span></div>') if it.get("foto") else ""
+    return (f'<article class="card trava">{foto}'
             f'<div class="in"><h3>{e(it["titulo"])}</h3><p class="teaser">Datas, horários, endereço com mapa e o que é de graça. Abre assim que você fizer o cadastro.</p>'
             '<button type="button" class="cta" data-botao="desbloquear">Quero ver</button></div></article>')
 
@@ -112,7 +114,7 @@ def pagina(m, teste=False):
     cfg = json.dumps({"slug": slug, "campanha": m["campanha"], "material": m["material"], "teste": teste}, ensure_ascii=False).replace("</", "<\\/")
     faq_html = "".join(f'<details{" open" if i == 0 else ""}><summary><h3>{html.escape(x["p"], quote=False)}</h3></summary><p>{html.escape(x["r"], quote=False)}</p></details>' for i, x in enumerate(faq))
     extra = f'<h2 class="secao">No guia completo, mais {len(resto)}</h2>' if resto else ""
-    cred = f'<p class="note">Foto de capa: {e(m["capa"]["credito"])}</p>' if m["capa"].get("credito") else ""
+    cred = f'<p class="note">Foto de capa: {e(m["capa"]["credito"])}</p>' if m["capa"].get("credito") and not m["capa"].get("padrao") else ""
     return cabeca(m["titulo_seo"], m["descricao"], url, SITE + capa, m.get("indexar", True) and not teste, grafo, slug) + topo() + f'''
 <main class="wrap">
 <div class="abre">
@@ -232,9 +234,11 @@ def pdf(m):
     for n, it in enumerate(m["itens"], 1):
         end = (f'<p class="end">{e(it.get("local", ""))}<br><a href="{e(maps(it["endereco"], it.get("local", "")))}">{e(it["endereco"])} · abrir no Google Maps</a></p>' if it.get("endereco") else "")
         fonte = f'<p class="f">Fonte oficial: <a href="{e(it["fonte_url"])}">{e(it.get("fonte", "site oficial"))}</a></p>' if it.get("fonte_url") else ""
-        blocos += (f'<article><img src="{uri(it["foto"])}"><div><span>{n:02d}</span><h3>{e(it["titulo"])}</h3>'
+        img = f'<img src="{uri(it["foto"])}">' if it.get("foto") else ""
+        cred_f = f'<p class="c">Foto: {e(it.get("credito", ""))}</p>' if it.get("foto") else ""
+        blocos += (f'<article{"" if img else " class=sf"}>{img}<div><span>{n:02d}</span><h3>{e(it["titulo"])}</h3>'
                    f'{"<p class=q>" + e(it["quando"]) + "</p>" if it.get("quando") else ""}<p>{e(it.get("texto", ""))}</p>{end}{fonte}'
-                   f'<p class="c">Foto: {e(it.get("credito", ""))}</p></div></article>')
+                   f'{cred_f}</div></article>')
     logo = (D / "assets/logo-frc.png").as_uri()
     d = m["conferido_em"].split("-")
     doc = f'''<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{e(m["material"])}</title>{FONTES}<style>
@@ -242,12 +246,12 @@ def pdf(m):
 .capa{{height:297mm;position:relative;page-break-after:always;overflow:hidden}} .capa .img{{height:175mm;background:url("{uri(m["capa"]["arquivo"])}") center/cover}}
 .capa .t{{padding:16mm 18mm}} .capa .logo{{height:11mm}} .capa h1{{font-size:28pt;margin:10mm 0 5mm}} .capa .b{{height:3mm;width:34mm;background:#e32104}} .capa p{{font-size:13pt;color:#5d6066}}
 main{{padding:12mm 16mm 0}} article{{display:grid;grid-template-columns:68mm 1fr;gap:7mm;padding:6mm 0;border-bottom:1px solid #e8e6e3;page-break-inside:avoid;min-height:56mm}}
-article img{{width:68mm;height:48mm;object-fit:cover;border-radius:4mm}} article span{{font:600 9pt Sora;color:#e32104;letter-spacing:.12em}} article h3{{font-size:13.5pt;margin:1mm 0 2mm}}
+article.sf{{grid-template-columns:1fr}} article img{{width:68mm;height:48mm;object-fit:cover;border-radius:4mm}} article span{{font:600 9pt Sora;color:#e32104;letter-spacing:.12em}} article h3{{font-size:13.5pt;margin:1mm 0 2mm}}
 article p{{margin:0 0 1.6mm}} .q{{font-weight:600}} a{{color:#b91b03}} .end a{{font-weight:600}} .f,.c{{font-size:8.5pt;color:#5d6066}}
 .fim{{margin:10mm 0;background:#e32104;color:#fff;border-radius:6mm;padding:8mm;page-break-inside:avoid}} .fim h2{{margin:0 0 3mm;font-size:16pt}} .fim a{{color:#fff;font-weight:600}} .fim p{{margin:1.5mm 0}}
 </style>
 <section class="capa"><div class="img"></div><div class="t"><img class="logo" src="{logo}"><h1>{e(m["titulo"])}</h1><div class="b"></div><p>{e(m["resumo"])}</p>
-<p style="font-size:9.5pt">Informações conferidas em {d[2]}/{d[1]}/{d[0]}. Confirme antes de sair, porque podem mudar. Foto de capa: {e(m["capa"].get("credito", ""))}</p></div></section>
+<p style="font-size:9.5pt">Informações conferidas em {d[2]}/{d[1]}/{d[0]}. Confirme antes de sair, porque podem mudar.{"" if m["capa"].get("padrao") else " Foto de capa: " + e(m["capa"].get("credito", ""))}</p></div></section>
 <main>{blocos}
 <div class="fim"><h2>Vai rodar pela Flórida?</h2><p>A Florida Rental Car monta a sua cotação de carro em português.</p>
 <p><a href="{e(zap("Oi! Li o " + m["material"] + " e quero uma cotação de carro."))}">WhatsApp +1 407 458 6695</a> · <a href="https://floridarentalcar.com.br">floridarentalcar.com.br</a> · <a href="https://www.instagram.com/floridarentalcar">@floridarentalcar</a></p>
@@ -278,6 +282,53 @@ article p{{margin:0 0 1.6mm}} .q{{font-weight:600}} a{{color:#b91b03}} .end a{{f
     print("pdf", out, out.stat().st_size // 1024, "KB")
 
 
+def redirecionamento(antigo, novo_slug):
+    """Página no endereço antigo que leva ao guia novo (o GitHub Pages não faz 301). Marca <!-- frc-redirect --> para o checador."""
+    alvo = f"{SITE}/dicas/{novo_slug}/"
+    return f'''<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Este guia mudou de endereço | Florida Rental Car</title>
+<meta name="robots" content="noindex,follow"><link rel="canonical" href="{e(alvo)}">
+<!-- frc-redirect {e(alvo)} -->
+<script>location.replace({json.dumps(alvo)}+location.search+location.hash)</script>
+<meta http-equiv="refresh" content="0;url={e(alvo)}">
+</head><body><p>Este guia mudou de endereço. <a href="{e(alvo)}">Abrir o guia</a>.</p></body></html>
+'''
+
+
+def revisao(materiais):
+    """/dicas/revisao/: capas de todos os guias com a tag de revisão, para a Alciara e a Lara conferirem (fora do Google)."""
+    url = SITE + "/dicas/revisao/"
+    cards = ""
+    for m in materiais:
+        rv = m.get("revisao") or {}
+        ok = rv.get("estado") == "revisada"
+        tag = (f'<span class="tag" style="background:#1a7f37">Revisada{(" por " + e(rv["por"])) if rv.get("por") else ""}</span>' if ok
+               else '<span class="tag">EM REVISÃO</span>')
+        v = (m["capa"].get("visao") or {})
+        capa_txt = ("Capa padrão da marca (sem foto aprovada)" if m["capa"].get("padrao") else
+                    f'Conferida por visão em {e(v.get("conferido_em", "?"))}: {e(v.get("mostra") or m["capa"]["alt"])}')
+        sem = sum(1 for i in m["itens"] if not i.get("foto"))
+        fotos = f"{len(m['itens']) - sem} de {len(m['itens'])} lugares com foto conferida" + (f"; {sem} sem foto de propósito" if sem else "")
+        click = f' · <a href="https://app.clickup.com/t/{e(m["clickup"])}" target="_blank" rel="noopener">post no ClickUp</a>' if m.get("clickup") else ""
+        cards += (f'<article class="card"><div class="foto"><img src="/dicas/{m["slug"]}/{e(m["capa"]["arquivo"])}" alt="{e(m["capa"]["alt"])}" loading="lazy">{tag}</div>'
+                  f'<div class="in"><h3>{e(m["material"])}</h3><p>{capa_txt}</p><p class="note">{fotos}. Crédito: {e(m["capa"].get("credito", ""))}</p>'
+                  f'<p class="note"><a href="/dicas/{m["slug"]}/">Abrir a página</a> · <a href="/dicas/{m["slug"]}/guia.pdf">Abrir o PDF</a>{click}</p></div></article>')
+    return cabeca("Revisão das capas | Florida Rental Car", "Conferência interna das capas dos guias.", url, SITE + "/dicas/assets/og-frc.png", False, [ORG], "revisao-de-capas") + topo() + f'''
+<main class="wrap"><div class="hub-head"><p class="rotulo" style="color:#e32104">Uso interno · Marketing</p><h1>Revisão das capas dos guias</h1>
+<p>Todo guia novo nasce <strong>EM REVISÃO</strong>. A capa já passou pela conferência por visão (é o tema? tem pessoa, cartaz, texto indevido, concorrente?). Se achar algo errado, avise no grupo Mkt.</p></div>
+<div class="cards">{cards}</div></main>
+{rodape()}
+</body></html>
+'''
+
+
+def sitemap(materiais):
+    urls = [SITE + "/"] + [f"{SITE}/dicas/{m['slug']}/" for m in materiais if m.get("indexar", True)]
+    (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+
+
 def main():
     materiais = []
     for f in sorted(D.glob("*/material.json")):
@@ -291,6 +342,20 @@ def main():
         materiais.append(m)
     materiais.sort(key=lambda m: m["conferido_em"], reverse=True)
     (D / "index.html").write_text(central(materiais), encoding="utf-8")
+    # endereços antigos que viraram redirecionamento (dicas/redirecionamentos.json: {"antigo": "novo-slug"})
+    arq_red = D / "redirecionamentos.json"
+    red = json.loads(arq_red.read_text(encoding="utf-8")) if arq_red.is_file() else {}
+    slugs = {m["slug"] for m in materiais}
+    for antigo, novo_slug in red.items():
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", antigo) or novo_slug not in slugs or antigo in slugs:
+            sys.exit(f"redirecionamento inválido: {antigo} -> {novo_slug}")
+        (D / antigo).mkdir(exist_ok=True)
+        (D / antigo / "index.html").write_text(redirecionamento(antigo, novo_slug), encoding="utf-8")
+        if (D / novo_slug / "guia.pdf").is_file():  # o modelo de WhatsApp já mandou o PDF do endereço antigo a clientes
+            shutil.copyfile(D / novo_slug / "guia.pdf", D / antigo / "guia.pdf")
+    (D / "revisao").mkdir(exist_ok=True)
+    (D / "revisao" / "index.html").write_text(revisao(materiais), encoding="utf-8")
+    sitemap(materiais)
     modelo = next(m for m in materiais if m["slug"] == "natal-orlando")
     (D / "modelo-post.html").write_text(pagina(modelo, teste=True), encoding="utf-8")
     (RAIZ / "suporte").mkdir(exist_ok=True)
@@ -299,6 +364,9 @@ def main():
     if "--pdf" in sys.argv:
         alvo = sys.argv[sys.argv.index("--pdf") + 1]
         pdf(next(m for m in materiais if m["slug"] == alvo))
+        for antigo, novo_slug in red.items():
+            if novo_slug == alvo:
+                shutil.copyfile(D / alvo / "guia.pdf", D / antigo / "guia.pdf")
 
 
 if __name__ == "__main__":

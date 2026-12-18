@@ -1,27 +1,44 @@
 {
- "slug": "quero",
+ "slug": "5-carters-pra-garimpar-em-orlando",
  "publicado": true,
  "indexar": true,
- "campanha": "eu",
- "palavra": "EU",
+ "campanha": "eu-quero",
+ "palavra": "EU QUERO",
  "clickup": "17tya5144qk",
- "material": "Quero",
- "titulo": "Quero",
- "titulo_seo": "Quero | Florida Rental Car",
- "descricao": "5 CARTER'S PRA GARIMPAR EM ORLANDO!",
- "resumo": "5 CARTER'S PRA GARIMPAR EM ORLANDO!",
- "conferido_em": "2026-12-17",
+ "material": "5 Carter's pra garimpar em Orlando",
+ "titulo": "5 Carter's pra garimpar em Orlando",
+ "titulo_seo": "5 Carter's pra garimpar em Orlando | Florida Rental Car",
+ "descricao": "Separei unidades pra você aproveitar sua viagem!",
+ "resumo": "Separei unidades pra você aproveitar sua viagem!",
+ "conferido_em": "2026-12-18",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "Quero",
-  "credito": "Freeholdman12, CC BY 4.0"
+  "alt": "Fachada de uma loja Carter's babies and kids em um shopping, com letreiro azul e verde",
+  "credito": "Mike Mozart from Funny YouTube, USA, CC BY 2.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fachada de uma loja Carter's babies and kids em um shopping, com letreiro azul e verde",
+   "conferido_em": "2026-12-18",
+   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+  }
+ },
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-18"
  },
  "gratis": 2,
  "itens": [
   {
    "titulo": "Winter Garden Village",
    "foto": "fotos/01.jpg",
+   "alt": "Pavilhão com torre de relógio no Winter Garden Village",
    "credito": "Freeholdman12, CC BY 4.0",
+   "visao": {
+    "aprovada": true,
+    "mostra": "Pavilhão com torre de relógio no Winter Garden Village",
+    "conferido_em": "2026-12-18",
+    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+   },
    "quando": "",
    "local": "Winter Garden Village",
    "endereco": "3049 Daniels Rd, Winter Garden, FL 34787",
@@ -29,8 +46,10 @@
   },
   {
    "titulo": "The Crosslands — Kissimmee",
-   "foto": "fotos/02.jpg",
-   "credito": "State Archives of Florida, Florida Memory, Public domain",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
    "quando": "",
    "local": "The Crosslands — Kissimmee",
    "endereco": "616 Centerview Blvd, Kissimmee, FL 34741",
@@ -38,8 +57,10 @@
   },
   {
    "titulo": "Waterford Lakes",
-   "foto": "fotos/03.jpg",
-   "credito": "WLCA1985, CC BY-SA 4.0",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
    "quando": "",
    "local": "Waterford Lakes",
    "endereco": "679 N Alafaya Trail, Orlando, FL 32828",
@@ -47,8 +68,10 @@
   },
   {
    "titulo": "Lake Buena Vista Factory Stores",
-   "foto": "fotos/04.jpg",
-   "credito": "Miosotis Jade, CC BY-SA 4.0",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
    "quando": "",
    "local": "Lake Buena Vista Factory Stores",
    "endereco": "15501 State Road 535, Orlando, FL 32821",
@@ -56,8 +79,10 @@
   },
   {
    "titulo": "Orlando Outlet Marketplace — Clearance",
-   "foto": "fotos/05.jpg",
-   "credito": "qwesy qwesy, CC BY 3.0",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
    "quando": "",
    "local": "Orlando Outlet Marketplace — Clearance",
    "endereco": "5269 International Dr, Orlando, FL 32819",
@@ -66,7 +91,7 @@
  ],
  "faq": [
   {
-   "p": "O que tem no guia Quero?",
+   "p": "O que tem no guia 5 Carter's pra garimpar em Orlando?",
    "r": "O guia traz 5 lugares: Winter Garden Village, The Crosslands — Kissimmee, Waterford Lakes, Lake Buena Vista Factory Stores, Orlando Outlet Marketplace — Clearance. Cada um com o endereço e o link do Google Maps."
   },
   {
