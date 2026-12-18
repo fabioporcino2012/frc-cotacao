@@ -28,7 +28,7 @@ EMOJI = re.compile("[\U0001F000-\U0001FFFF☀-➿⬀-⯿⏩-⏺️‍]")
 END = re.compile(r"(\b\d{1,6}\s+.+,\s*FL(\s+\d{5})?\b)|(,\s*FL\s+\d{5}\b)")
 URL = re.compile(r"https?://\S+")
 MARCAS = ["Orlando", "Miami", "Flórida", "Florida", "Kissimmee", "Winter Park", "Winter Garden", "Disney", "Dollar Tree", "Dollar Trees",
-          "Carter's", "OshKosh", "Tommy Hilfiger", "Tommy", "Macy's", "Marshalls", "Nordstrom Rack", "Walmart", "Target", "Sephora"]
+          "Carter's", "American Eagle", "OshKosh", "Tommy Hilfiger", "Tommy", "Macy's", "Marshalls", "Nordstrom Rack", "Walmart", "Target", "Sephora"]
 INICIO = time.time()
 
 
@@ -134,7 +134,7 @@ PROMPT = """Leia o arquivo de imagem {arq} com a ferramenta Read e confira se el
 Tema esperado: {tema}.
 Responda SOMENTE um JSON em uma linha, sem texto antes nem depois, com estas chaves:
 "mostra": o que a foto mostra, em português, uma frase curta;
-"e_o_tema": true só se a foto mostra de fato o lugar, a loja ou a marca do tema (outro lugar, outra marca, mapa, retrato ou foto histórica = false);
+"e_o_tema": true só se a foto mostra de fato o lugar, a loja ou a marca do tema; se o tema cita uma marca, o nome ou logo dessa marca precisa estar visível na foto (outro lugar, outra marca, mapa, retrato ou foto histórica = false);
 "pessoa_em_destaque": true se há rosto ou pessoa em primeiro plano (gente pequena e distante não conta);
 "cartaz_ou_texto_indevido": true se há cartaz de procurado, aviso, política, propaganda de outra empresa, marca d'água ou texto sem relação com o tema;
 "marca_concorrente": true se aparece locadora de carros concorrente (Hertz, Avis, Enterprise, Alamo, Budget, Sixt, National, Thrifty, Dollar Rent A Car, Fox, Localiza); a loja Dollar Tree não é concorrente;
@@ -225,12 +225,15 @@ def planejar(x):
     """Pede ao modelo (só texto) o tema e as consultas de busca da capa; se falhar, usa o título e o primeiro lugar."""
     ini = x["itens"][0]["titulo"].split("—")[0].strip()
     plano = {"tema": f"fachada ou interior de loja/lugar do guia \"{x['titulo']}\" (por exemplo {ini})", "consultas": [x["titulo"], ini + " store", ini]}
+    lugares = "; ".join(i["titulo"] for i in x["itens"][:6])
     try:
         p = subprocess.run([VISAO_CMD, "-p", "--output-format", "text",
-                            f"Guia de compras/passeios: \"{x['titulo']}\". Primeiro item: \"{ini}\". Responda SOMENTE um JSON em uma linha com "
-                            "\"tema\" (frase em português: o que a foto de capa precisa mostrar, ex.: fachada de uma loja Carter's de roupa infantil) e "
-                            "\"consultas\" (lista de 3 buscas curtas em inglês para o Wikimedia Commons que achem foto REAL da marca ou do lugar, "
-                            "ex.: [\"Carter's store\", \"Carter's babies and kids\"]). Não invente marca que não esteja no título."],
+                            f"Guia de compras/passeios da Florida Rental Car. Título: \"{x['titulo']}\". Resumo: \"{x.get('resumo', '')[:240]}\". Lugares: {lugares}. "
+                            "Regra: se o título cita uma marca ou tipo de loja (ex.: Carter's, Tommy Hilfiger, American Eagle, Macy's, Dollar Tree, perfumes), "
+                            "a capa precisa mostrar ESSA marca ou tipo de loja (fachada ou vitrine com o nome visível), e não o shopping. Se o título é de passeios ou cidades, "
+                            "a capa mostra o lugar principal. Responda SOMENTE um JSON em uma linha com \"tema\" (frase em português dizendo o que a foto de capa precisa mostrar, "
+                            "ex.: fachada de uma loja Carter's de roupa infantil com o nome visível) e \"consultas\" (lista de 3 buscas curtas em inglês para o Wikimedia Commons "
+                            "que achem foto REAL dessa marca ou lugar, ex.: [\"Carter's store\", \"Carter's babies and kids\"]). Não invente marca que não esteja no título."],
                            capture_output=True, text=True, timeout=180, cwd="/tmp")
         j = json.loads(re.findall(r"\{.*\}", p.stdout)[-1])
         if isinstance(j.get("consultas"), list) and j["consultas"] and isinstance(j.get("tema"), str):
