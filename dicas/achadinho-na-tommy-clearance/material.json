@@ -1,7 +1,7 @@
 {
  "slug": "achadinho-na-tommy-clearance",
- "publicado": false,
- "indexar": false,
+ "publicado": true,
+ "indexar": true,
  "campanha": "quero",
  "palavra": "QUERO",
  "clickup": "17tya515tqb",
@@ -13,34 +13,37 @@
  "conferido_em": "2026-12-17",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "Achadinho na Tommy Clearance",
-  "credito": "United States Department of Justice, Public domain"
+  "alt": "Fachada de uma loja Tommy Hilfiger em um outlet de Orlando (Vineland Ave.), com o letreiro e três faixas vermelhas nas janelas",
+  "credito": "Miosotis Jade, CC BY-SA 4.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fachada de uma loja Tommy Hilfiger em um outlet de Orlando (Vineland Ave.), com o letreiro e três faixas vermelhas nas janelas",
+   "conferido_em": "2026-12-18",
+   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+  }
+ },
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-18"
  },
  "gratis": 1,
  "itens": [
   {
    "titulo": "Tommy Hilfiger — The Loop",
-   "foto": "fotos/01.jpg",
-   "credito": "United States Department of Justice, Public domain",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
    "quando": "",
    "local": "Tommy Hilfiger — The Loop",
-   "endereco": "Kissimmee, FL 34741",
-   "texto": "2613 W Osceola Pkwy, Space B-39"
-  },
-  {
-   "titulo": "Google Maps:",
-   "foto": "fotos/02.jpg",
-   "credito": "Asoundd, CC BY-SA 4.0",
-   "quando": "",
-   "local": "Google Maps:",
-   "endereco": "Google Maps:, Florida",
-   "texto": "https://www.google.com/maps/search/?api=1&query=Tommy+Hilfiger+2613+W+Osceola+Pkwy+Kissimmee+FL"
+   "endereco": "2613 W Osceola Pkwy, Space B-39, Kissimmee, FL 34741",
+   "texto": ""
   }
  ],
  "faq": [
   {
    "p": "O que tem no guia Achadinho na Tommy Clearance?",
-   "r": "O guia traz 2 lugares: Tommy Hilfiger — The Loop, Google Maps:. Cada um com o endereço e o link do Google Maps."
+   "r": "O guia traz 1 lugar: Tommy Hilfiger — The Loop. Cada um com o endereço e o link do Google Maps."
   },
   {
    "p": "O guia é gratuito?",
@@ -50,6 +53,5 @@
    "p": "O que preciso saber antes de ir?",
    "r": "Os preços, modelos e tamanhos variam conforme o estoque. Vale chegar cedo e garimpar!"
   }
- ],
- "retirado": "2026-12-18 T20845: capa era foto de aviso do FBI (busca de imagem errada); refazer com foto real da loja"
+ ]
 }
