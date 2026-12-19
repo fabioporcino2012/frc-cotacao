@@ -296,6 +296,21 @@ def redirecionamento(antigo, novo_slug):
 '''
 
 
+def botoes_revisao(m, ok):
+    """T-22084: Aprovar e Corrigir capa por guia (só equipe de Marketing; o código de acesso é pedido no 1º clique)."""
+    slug = m["slug"]
+    opcoes = '<option value="">Escolher outra foto do guia (opcional)</option>' + "".join(
+        f'<option value="{e(SITE)}/dicas/{slug}/{e(i["foto"])}">{e(i["titulo"])}</option>' for i in m["itens"] if i.get("foto"))
+    aprovar = "" if ok else f'<button type="button" class="cta" data-rev="aprovar" data-slug="{slug}">Aprovar e publicar</button> '
+    return (f'<div class="rev" data-slug="{slug}" style="margin-top:12px">{aprovar}'
+            f'<button type="button" class="cta sec" data-rev="abrir-corrigir" data-slug="{slug}">Corrigir capa</button>'
+            f'<form class="rev-corrigir" hidden style="margin-top:10px"><label>O que está errado na capa?<br><textarea name="motivo" rows="3" required minlength="3" maxlength="500" style="width:100%"></textarea></label>'
+            f'<label>Outra foto<br><select name="foto_guia" style="width:100%">{opcoes}</select></label>'
+            f'<label>ou link (https) de outra foto<br><input name="foto_url" type="url" maxlength="500" placeholder="https://..." style="width:100%"></label>'
+            f'<button type="submit" class="cta" style="margin-top:8px">Enviar pedido de correção</button></form>'
+            f'<p class="rev-msg note" role="status"></p></div>')
+
+
 def revisao(materiais):
     """/dicas/revisao/: capas de todos os guias com a tag de revisão, para a Alciara e a Lara conferirem (fora do Google)."""
     url = SITE + "/dicas/revisao/"
@@ -313,12 +328,14 @@ def revisao(materiais):
         click = f' · <a href="https://app.clickup.com/t/{e(m["clickup"])}" target="_blank" rel="noopener">post no ClickUp</a>' if m.get("clickup") else ""
         cards += (f'<article class="card"><div class="foto"><img src="/dicas/{m["slug"]}/{e(m["capa"]["arquivo"])}" alt="{e(m["capa"]["alt"])}" loading="lazy">{tag}</div>'
                   f'<div class="in"><h3>{e(m["material"])}</h3><p>{capa_txt}</p><p class="note">{fotos}. Crédito: {e(m["capa"].get("credito", ""))}</p>'
-                  f'<p class="note"><a href="/dicas/{m["slug"]}/">Abrir a página</a> · <a href="/dicas/{m["slug"]}/guia.pdf">Abrir o PDF</a>{click}</p></div></article>')
+                  f'<p class="note"><a href="/dicas/{m["slug"]}/">Abrir a página</a> · <a href="/dicas/{m["slug"]}/guia.pdf">Abrir o PDF</a>{click}</p>'
+                  + botoes_revisao(m, ok) + '</div></article>')
     return cabeca("Revisão das capas | Florida Rental Car", "Conferência interna das capas dos guias.", url, SITE + "/dicas/assets/og-frc.png", False, [ORG], "revisao-de-capas") + topo() + f'''
 <main class="wrap"><div class="hub-head"><p class="rotulo" style="color:#e32104">Uso interno · Marketing</p><h1>Revisão das capas dos guias</h1>
-<p>Todo guia novo nasce <strong>EM REVISÃO</strong>. A capa já passou pela conferência por visão (é o tema? tem pessoa, cartaz, texto indevido, concorrente?). Se achar algo errado, avise no grupo Mkt.</p></div>
+<p>Todo guia novo nasce <strong>EM REVISÃO</strong>. A capa já passou pela conferência por visão (é o tema? tem pessoa, cartaz, texto indevido, concorrente?). Em cada guia: <strong>Aprovar e publicar</strong> tira da revisão; <strong>Corrigir capa</strong> pede a troca (diga o que está errado e, se quiser, escolha outra foto). Na primeira vez a página pede o código de acesso da equipe de Marketing.</p></div>
 <div class="cards">{cards}</div></main>
 {rodape()}
+<script src="/dicas/assets/revisao.js" defer></script>
 </body></html>
 '''
 
