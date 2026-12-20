@@ -1,0 +1,82 @@
+{
+ "slug": "outlets-orlando",
+ "campanha": "comente_outlet",
+ "titulo": "Outlets em Orlando: Vineland e International Drive",
+ "descricao": "Os dois Premium Outlets de Orlando, Vineland e International Drive: endereço, mapa e o que procurar. Guia grátis em português.",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Torre de lojas com palmeiras em um dos Premium Outlets de Orlando",
+  "credito": "qwesy qwesy / Wikimedia Commons (panoramio), CC BY 3.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Torre de lojas com palmeiras em um dos Premium Outlets de Orlando",
+   "conferido_em": "2026-12-19",
+   "por": "conferência manual por visão (Claude Code, 19/12/2026)"
+  }
+ },
+ "itens": [
+  {
+   "titulo": "Orlando Vineland Premium Outlets",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Orlando Vineland Premium Outlets",
+   "endereco": "8200 Vineland Ave, Orlando, FL 32821",
+   "texto": "Fica perto da Disney e do SeaWorld. Guias de turismo citam marcas como Nike, adidas, Calvin Klein, Converse, FILA, American Eagle, Coach e Michael Kors. Veja o diretório oficial, porque as lojas mudam.",
+   "fonte": "Premium Outlets",
+   "fonte_url": "https://www.premiumoutlets.com/outlet/orlando-vineland"
+  },
+  {
+   "titulo": "Orlando International Premium Outlets",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Orlando International Premium Outlets",
+   "endereco": "4951 International Dr, Orlando, FL 32819",
+   "texto": "Fica no extremo norte da International Drive. Confira no diretório oficial as lojas de cada marca que você procura.",
+   "fonte": "Premium Outlets",
+   "fonte_url": "https://www.premiumoutlets.com/outlet/orlando-international"
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia Outlets em Orlando: Vineland e International Drive?",
+   "r": "O guia traz 2 itens: Orlando Vineland Premium Outlets, Orlando International Premium Outlets. Cada um com endereço e link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "Qual a diferença entre os dois outlets de Orlando?",
+   "r": "O Vineland (8200 Vineland Ave) fica na região da Disney e do SeaWorld. O International (4951 International Dr) fica na International Drive. As marcas mudam de um para o outro, então confira o diretório oficial de cada um."
+  },
+  {
+   "p": "O que procurar nos outlets?",
+   "r": "Compare o preço com o da loja comum, olhe as liquidações de fim de coleção e veja as promoções do dia no site oficial. Tênis, roupas e acessórios costumam concentrar as buscas dos brasileiros."
+  },
+  {
+   "p": "Dá para ir aos dois no mesmo dia?",
+   "r": "Dá, mas cada um pede várias horas de passeio. Com carro você escolhe o horário e leva as sacolas direto ao porta-malas."
+  },
+  {
+   "p": "Os endereços estão conferidos?",
+   "r": "Sim, conferidos em fontes públicas em 19/12/2026. Horários e lojas mudam: confirme no site oficial antes de ir."
+  }
+ ],
+ "publicado": true,
+ "indexar": true,
+ "conferido_em": "2026-12-19",
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-19"
+ },
+ "gratis": 2,
+ "titulo_seo": "Outlets em Orlando: Vineland e International Drive | Florida Rental Car",
+ "material": "Outlets em Orlando: Vineland e International Drive",
+ "resumo": "Os dois Premium Outlets de Orlando, Vineland e International Drive: endereço, mapa e o que procurar. Guia grátis em português."
+}
