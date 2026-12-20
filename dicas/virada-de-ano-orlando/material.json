@@ -1,0 +1,134 @@
+{
+ "slug": "virada-de-ano-orlando",
+ "campanha": "comente_virada",
+ "titulo": "Virada de ano em Orlando: parques, fogos e dicas de carro",
+ "descricao": "Onde ver a virada de 2026 para 2027 em Orlando: parques, CityWalk, Disney Springs e ICON Park, com fonte de cada informação e dicas de carro.",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Fogos de artifício coloridos sobre o castelo da Cinderela, no Magic Kingdom, à noite",
+  "credito": "Candace Lindemann / Wikimedia Commons, CC BY 2.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fogos de artifício coloridos sobre o castelo da Cinderela, no Magic Kingdom, à noite",
+   "conferido_em": "2026-12-19",
+   "por": "conferência manual por visão (Claude Code, 19/12/2026)"
+  }
+ },
+ "itens": [
+  {
+   "titulo": "SeaWorld Orlando",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "31/12/2026",
+   "local": "SeaWorld Orlando",
+   "endereco": "7007 Sea World Dr, Orlando, FL 32821",
+   "texto": "Fogos à meia-noite, incluídos no ingresso do parque, com DJs das 20h30 às 00h30. Ingresso do parque é obrigatório.",
+   "fonte": "SeaWorld (site oficial)",
+   "fonte_url": "https://seaworld.com/orlando/events/new-years-eve/"
+  },
+  {
+   "titulo": "Universal Orlando: Epic Universe, Universal Studios e Islands of Adventure",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "31/12/2026",
+   "local": "Universal Orlando: Epic Universe, Universal Studios e Islands of Adventure",
+   "endereco": "6000 Universal Blvd, Orlando, FL 32819",
+   "texto": "Segundo a imprensa especializada, Universal Studios e Islands of Adventure funcionam das 9h à 1h, com contagem à meia-noite. O Epic Universe abre às 10h e fecha à meia-noite, com contagem no Cosmos Fountain. Precisa de ingresso do parque.",
+   "fonte": "Inside the Magic, 14/12/2026",
+   "fonte_url": "https://insidethemagic.net/2026/12/universal-orlando-sets-16-hour-new-years-eve-days-but-epic-universe-closes-at-midnight-bwb1/"
+  },
+  {
+   "titulo": "Universal CityWalk",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "31/12/2026",
+   "local": "Universal CityWalk",
+   "endereco": "6000 Universal Blvd, Orlando, FL 32819",
+   "texto": "Contagem à meia-noite e fechamento às 2h. Não exige ingresso de parque; o estacionamento e algumas casas são pagos. Espere muita gente.",
+   "fonte": "Attractions Magazine, atualizado em 18/12/2026",
+   "fonte_url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/"
+  },
+  {
+   "titulo": "Disney: Magic Kingdom, Epcot e Hollywood Studios",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "31/12/2026",
+   "local": "Disney: Magic Kingdom, Epcot e Hollywood Studios",
+   "endereco": "1180 Seven Seas Dr, Lake Buena Vista, FL 32830",
+   "texto": "Segundo a Attractions Magazine: fogos no Magic Kingdom às 18h30 e 23h50, no Epcot às 18h30 e 23h54 e no Hollywood Studios às 23h57. A página oficial da Disney só confirma fogos especiais no Magic Kingdom e no Epcot, sem horário. Confirme no app My Disney Experience.",
+   "fonte": "Attractions Magazine, atualizado em 18/12/2026",
+   "fonte_url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/"
+  },
+  {
+   "titulo": "Disney Springs",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "31/12/2026",
+   "local": "Disney Springs",
+   "endereco": "1486 Buena Vista Dr, Lake Buena Vista, FL 32830",
+   "texto": "Entrada e estacionamento grátis. Segundo a imprensa, não tem fogos nem contagem oficial e fecha às 23h. Bom para jantar e música ao vivo.",
+   "fonte": "Attractions Magazine, atualizado em 18/12/2026",
+   "fonte_url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/"
+  },
+  {
+   "titulo": "ICON Park",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "31/12/2026",
+   "local": "ICON Park",
+   "endereco": "8375 International Dr, Orlando, FL 32819",
+   "texto": "Segundo a Attractions Magazine, festa grátis com Beach Ball Drop a partir das 19h e contagem à meia-noite. Só uma fonte cita o evento: confirme com o ICON Park antes de ir.",
+   "fonte": "Attractions Magazine, atualizado em 18/12/2026",
+   "fonte_url": "https://attractionsmagazine.com/where-orlando-new-years-eve-2026-near-theme-parks/"
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia Virada de ano em Orlando: parques, fogos e dicas de carro?",
+   "r": "O guia traz 6 itens: SeaWorld Orlando, Universal Orlando: Epic Universe, Universal Studios e Islands of Adventure, Universal CityWalk, Disney: Magic Kingdom, Epcot e Hollywood Studios, Disney Springs, ICON Park. Cada um com endereço e link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "Onde ver os fogos da virada em Orlando?",
+   "r": "Os parques da Disney, da Universal e o SeaWorld têm contagem e fogos. CityWalk e ICON Park fazem festas sem ingresso de parque. Cada item do guia mostra a fonte e a data da informação."
+  },
+  {
+   "p": "Preciso de ingresso para ver a virada?",
+   "r": "Nos parques, sim. No Universal CityWalk, no Disney Springs e no ICON Park a entrada não exige ingresso de parque, mas pode haver cobrança de estacionamento ou de algumas casas."
+  },
+  {
+   "p": "Como evitar trânsito e estacionamento lotado na virada?",
+   "r": "Saia mais cedo do que o normal, defina o ponto de volta antes de entrar e confira no app oficial de cada parque o aviso de lotação. Com carro alugado você escolhe o horário de ir e voltar."
+  },
+  {
+   "p": "Os horários são oficiais?",
+   "r": "Só o SeaWorld confirma pelo site oficial. Os demais vêm de imprensa especializada, de 14 a 18/12/2026. Horários mudam: confirme no app ou no site de cada local."
+  }
+ ],
+ "publicado": true,
+ "indexar": true,
+ "conferido_em": "2026-12-19",
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-19"
+ },
+ "gratis": 2,
+ "titulo_seo": "Virada de ano em Orlando: parques, fogos e dicas de carro | Florida Rental Car",
+ "material": "Virada de ano em Orlando: parques, fogos e dicas de carro",
+ "resumo": "Onde ver a virada de 2026 para 2027 em Orlando: parques, CityWalk, Disney Springs e ICON Park, com fonte de cada informação e dicas de carro."
+}
