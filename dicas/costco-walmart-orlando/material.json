@@ -1,0 +1,155 @@
+{
+ "slug": "costco-walmart-orlando",
+ "campanha": "comente_costco",
+ "titulo": "Costco e Walmart em Orlando: endereços e dicas",
+ "descricao": "4 Costco e 3 Walmart Supercenter em Orlando e região, com endereço, link do Google Maps e como funciona o cartão de sócio. Guia grátis em português.",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Letreiro de uma loja Walmart em Orlando",
+  "credito": "Miosotis Jade / Wikimedia Commons, CC BY-SA 4.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Letreiro de uma loja Walmart em Orlando",
+   "conferido_em": "2026-12-19",
+   "por": "conferência manual por visão (Claude Code, 19/12/2026)"
+  }
+ },
+ "itens": [
+  {
+   "titulo": "Costco Orlando (Gardens Park)",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Costco Orlando (Gardens Park)",
+   "endereco": "4696 Gardens Park Blvd, Orlando, FL 32839",
+   "texto": "Página oficial da loja no costco.com. A página lista posto de gasolina. Entrada e compras com cartão de sócio.",
+   "fonte": "costco.com",
+   "fonte_url": "https://www.costco.com/w/-/fl/orlando/1235"
+  },
+  {
+   "titulo": "Costco Winter Park (University Blvd)",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Costco Winter Park (University Blvd)",
+   "endereco": "3333 University Blvd, Winter Park, FL 32792",
+   "texto": "Página oficial da loja no costco.com. A página lista posto de gasolina. Entrada e compras com cartão de sócio.",
+   "fonte": "costco.com",
+   "fonte_url": "https://www.costco.com/w/-/fl/winter-park/185"
+  },
+  {
+   "titulo": "Costco Altamonte Springs",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Costco Altamonte Springs",
+   "endereco": "741 Orange Ave, Altamonte Springs, FL 32714",
+   "texto": "Página oficial da loja no costco.com. Fica ao norte de Orlando. A página lista posto de gasolina.",
+   "fonte": "costco.com",
+   "fonte_url": "https://www.costco.com/w/-/fl/altamonte-springs/183"
+  },
+  {
+   "titulo": "Costco Clermont",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Costco Clermont",
+   "endereco": "4600 Collina Terrace, Clermont, FL 34711",
+   "texto": "Página oficial da loja no costco.com. Fica a oeste de Orlando. A página lista posto de gasolina.",
+   "fonte": "costco.com",
+   "fonte_url": "https://www.costco.com/w/-/fl/clermont/1649"
+  },
+  {
+   "titulo": "Walmart Supercenter S Kirkman Rd (loja 1220)",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Walmart Supercenter S Kirkman Rd (loja 1220)",
+   "endereco": "2500 S Kirkman Rd, Orlando, FL 32811",
+   "texto": "Fica na região da International Drive. Endereço conferido na página oficial da loja no walmart.com.",
+   "fonte": "walmart.com",
+   "fonte_url": "https://www.walmart.com/store/1220-orlando-fl"
+  },
+  {
+   "titulo": "Walmart Supercenter Turkey Lake Rd (loja 4332)",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Walmart Supercenter Turkey Lake Rd (loja 4332)",
+   "endereco": "8990 Turkey Lake Rd, Orlando, FL 32819",
+   "texto": "Fica na região de Dr. Phillips, perto da International Drive. Endereço conferido em mapa público (OpenStreetMap) e em resultado de busca do walmart.com. Confirme na página da loja antes de ir.",
+   "fonte": "walmart.com",
+   "fonte_url": "https://www.walmart.com/store/4332-orlando-fl"
+  },
+  {
+   "titulo": "Walmart Supercenter Vineland Rd, Kissimmee (loja 5420)",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Walmart Supercenter Vineland Rd, Kissimmee (loja 5420)",
+   "endereco": "3250 Vineland Rd, Kissimmee, FL 34746",
+   "texto": "Fica em Kissimmee, no lado da Disney. Endereço conferido em mapa público (OpenStreetMap) e em resultado de busca do walmart.com. Confirme na página da loja antes de ir.",
+   "fonte": "walmart.com",
+   "fonte_url": "https://www.walmart.com/store/5420-kissimmee-fl"
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia Costco e Walmart em Orlando?",
+   "r": "O guia traz 7 itens: 4 Costco e 3 Walmart Supercenter. Cada um com endereço e link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "Preciso de cartão de sócio para comprar no Costco?",
+   "r": "Sim. Segundo as regras de associação no site oficial do Costco, o cartão é lido na entrada do depósito e mostrado no caixa. Quem não é sócio só compra o que a lei exige, como receitas médicas. Veja as regras e como se associar em costco.com."
+  },
+  {
+   "p": "Posso abastecer no posto do Costco sem ser sócio?",
+   "r": "O site oficial do Costco diz que o combustível Kirkland Signature é de acesso exclusivo para sócios: o cartão é apresentado na bomba."
+  },
+  {
+   "p": "Como pagar no Costco?",
+   "r": "A página oficial de regras do Costco lista, para os depósitos, cartões Visa, débito, dinheiro, cheque, EBT e Costco Shop Card. Ela não cita outras bandeiras, então confirme no caixa antes de contar com outro cartão."
+  },
+  {
+   "p": "Qual a diferença entre Walmart e Costco?",
+   "r": "O Costco exige cartão de sócio. O Walmart Supercenter é aberto ao público e traz mercado, roupas, eletrônicos e brinquedos num só lugar."
+  },
+  {
+   "p": "Preciso de carro para ir a esses lugares?",
+   "r": "Na prática, sim: as lojas ficam em avenidas grandes e as compras são volumosas. Com carro alugado você escolhe o horário e leva tudo direto ao porta-malas."
+  },
+  {
+   "p": "Os endereços estão conferidos?",
+   "r": "Conferidos em fontes públicas em 19/12/2026. Horários e lojas mudam: confirme no site oficial antes de ir."
+  }
+ ],
+ "publicado": true,
+ "indexar": true,
+ "conferido_em": "2026-12-19",
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-19"
+ },
+ "gratis": 2,
+ "titulo_seo": "Costco e Walmart em Orlando: endereços e dicas | Florida Rental Car",
+ "material": "Costco e Walmart em Orlando: endereços e dicas",
+ "resumo": "4 Costco e 3 Walmart Supercenter em Orlando e região, com endereço, mapa e como funciona o cartão de sócio. Guia grátis em português."
+}

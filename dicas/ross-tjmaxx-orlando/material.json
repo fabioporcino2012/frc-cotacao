@@ -1,0 +1,181 @@
+{
+ "slug": "ross-tjmaxx-orlando",
+ "campanha": "comente_ross",
+ "titulo": "Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando",
+ "descricao": "9 lojas de desconto em Orlando e região (Nordstrom Rack, Ross, Marshalls e TJ Maxx) com endereço e link do Google Maps, e o que saber sobre a Saks Off 5th. Guia grátis em português.",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Fachada de uma loja Marshalls no Millenia Plaza, em Orlando",
+  "credito": "Miosotis Jade / Wikimedia Commons, CC BY-SA 4.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fachada de uma loja Marshalls no Millenia Plaza, em Orlando",
+   "conferido_em": "2026-12-19",
+   "por": "conferência manual por visão (Claude Code, 19/12/2026)"
+  }
+ },
+ "itens": [
+  {
+   "titulo": "Nordstrom Rack Millenia Crossing",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Nordstrom Rack Millenia Crossing",
+   "endereco": "4036 Eastgate Dr, Orlando, FL 32839",
+   "texto": "Liquidação da Nordstrom perto do Mall at Millenia. Endereço conferido na página oficial da loja.",
+   "fonte": "stores.nordstromrack.com",
+   "fonte_url": "https://stores.nordstromrack.com/us/fl/orlando/4036-eastgate-dr"
+  },
+  {
+   "titulo": "Nordstrom Rack Lake Nona",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Nordstrom Rack Lake Nona",
+   "endereco": "6015 Lake Nona Blvd, Orlando, FL 32827",
+   "texto": "Fica no sudeste de Orlando, longe da International Drive. Endereço conferido na página oficial da loja.",
+   "fonte": "stores.nordstromrack.com",
+   "fonte_url": "https://stores.nordstromrack.com/us/fl/orlando/6015-lake-nona-blvd"
+  },
+  {
+   "titulo": "Nordstrom Rack Winter Park Square",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Nordstrom Rack Winter Park Square",
+   "endereco": "1090 Orlando Ave, Suite 101, Winter Park, FL 32789",
+   "texto": "Fica em Winter Park, ao norte do centro. Endereço conferido na página oficial da loja.",
+   "fonte": "stores.nordstromrack.com",
+   "fonte_url": "https://stores.nordstromrack.com/us/fl/winter-park/1090-orlando-avenue"
+  },
+  {
+   "titulo": "Ross Dress for Less Vineland Pointe",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Ross Dress for Less Vineland Pointe",
+   "endereco": "11625 Regency Village Dr, Orlando, FL 32821",
+   "texto": "Fica perto dos outlets e da Disney. Endereço conferido no diretório de lojas da International Drive e em lista de shoppings. Veja o localizador oficial da Ross.",
+   "fonte": "rossstores.com",
+   "fonte_url": "https://www.rossstores.com/store-locator/"
+  },
+  {
+   "titulo": "Marshalls Regency Village",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Marshalls Regency Village",
+   "endereco": "11637 Regency Village Dr, Orlando, FL 32821",
+   "texto": "Fica na mesma região da Ross do Vineland Pointe. Endereço conferido no diretório de lojas da International Drive. Veja o localizador oficial da Marshalls.",
+   "fonte": "marshalls.com",
+   "fonte_url": "https://www.marshalls.com/"
+  },
+  {
+   "titulo": "Marshalls Millenia Plaza",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Marshalls Millenia Plaza",
+   "endereco": "4648 Millenia Plaza Way, Orlando, FL",
+   "texto": "Fica perto do Mall at Millenia. Endereço conferido em mapa público (OpenStreetMap). Veja o localizador oficial da Marshalls.",
+   "fonte": "marshalls.com",
+   "fonte_url": "https://www.marshalls.com/"
+  },
+  {
+   "titulo": "TJ Maxx International Drive",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "TJ Maxx International Drive",
+   "endereco": "5295 International Dr, Orlando, FL 32819",
+   "texto": "Na região da International Drive. Endereço conferido em listas públicas de lojas. Veja o localizador oficial da TJ Maxx.",
+   "fonte": "tjmaxx.tjx.com",
+   "fonte_url": "https://tjmaxx.tjx.com/"
+  },
+  {
+   "titulo": "TJ Maxx Waterford Lakes",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "TJ Maxx Waterford Lakes",
+   "endereco": "1063 Alafaya Trail, Orlando, FL 32828",
+   "texto": "Fica no Waterford Lakes Town Center, a leste de Orlando. Endereço conferido em listas públicas de lojas. Veja o localizador oficial da TJ Maxx.",
+   "fonte": "tjmaxx.tjx.com",
+   "fonte_url": "https://tjmaxx.tjx.com/"
+  },
+  {
+   "titulo": "TJ Maxx Vineland Rd, Kissimmee",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "TJ Maxx Vineland Rd, Kissimmee",
+   "endereco": "3215 Vineland Rd, Kissimmee, FL 34746",
+   "texto": "Fica em Kissimmee, no lado da Disney. Endereço conferido em mapa público (OpenStreetMap) e em lista pública de lojas. Veja o localizador oficial da TJ Maxx.",
+   "fonte": "tjmaxx.tjx.com",
+   "fonte_url": "https://tjmaxx.tjx.com/"
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando?",
+   "r": "O guia traz 9 itens: 3 Nordstrom Rack, 1 Ross, 2 Marshalls e 3 TJ Maxx. Cada um com endereço e link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "E a Saks Off 5th em Orlando?",
+   "r": "Não incluímos. Reportagens de janeiro de 2026 informaram que as duas lojas de Orlando, nos outlets Vineland e International, entrariam em liquidação de fechamento a partir de 31/01/2026, e o site da rede aparece fora do ar. Não encontramos confirmação de loja aberta."
+  },
+  {
+   "p": "Existem mais lojas Ross, TJ Maxx e Marshalls?",
+   "r": "Sim, existem outras na região. Listamos as que conseguimos conferir. Para ver todas as unidades perto do seu hotel, use os localizadores oficiais: rossstores.com, tjmaxx.tjx.com e marshalls.com."
+  },
+  {
+   "p": "Como garimpar nessas lojas?",
+   "r": "O estoque muda o tempo todo e varia de loja para loja. Olhe com calma os corredores de marcas, compare a etiqueta com o preço de outras lojas e confira a política de troca no caixa antes de pagar."
+  },
+  {
+   "p": "Qual a diferença entre Nordstrom Rack e as outras?",
+   "r": "A Nordstrom Rack é a rede de liquidação da Nordstrom, vista como a mais voltada a marcas de departamento. Ross, TJ Maxx e Marshalls são redes de desconto com mistura de marcas."
+  },
+  {
+   "p": "Preciso de carro?",
+   "r": "Na prática, sim: as lojas ficam em centros comerciais espalhados pela cidade. Com carro alugado você junta várias paradas no mesmo dia e leva as sacolas no porta-malas."
+  },
+  {
+   "p": "Os endereços estão conferidos?",
+   "r": "Conferidos em fontes públicas em 19/12/2026. Horários e lojas mudam: confirme no site oficial antes de ir."
+  }
+ ],
+ "publicado": true,
+ "indexar": true,
+ "conferido_em": "2026-12-19",
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-19"
+ },
+ "gratis": 2,
+ "titulo_seo": "Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando | Florida Rental Car",
+ "material": "Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando",
+ "resumo": "9 lojas de desconto em Orlando e região com endereço e mapa, e o que saber sobre a Saks Off 5th. Guia grátis em português."
+}
