@@ -1,8 +1,8 @@
 {
  "slug": "ross-tjmaxx-orlando",
  "campanha": "comente_ross",
- "titulo": "Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando",
- "descricao": "9 lojas de desconto em Orlando e região (Nordstrom Rack, Ross, Marshalls e TJ Maxx) com endereço e link do Google Maps, e o que saber sobre a Saks Off 5th. Guia grátis em português.",
+ "titulo": "Burlington, Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando",
+ "descricao": "19 lojas de desconto em Orlando e região (Burlington, Nordstrom Rack, Ross, Marshalls e TJ Maxx) com endereço e link do Google Maps, e o que saber sobre a Saks Off 5th. Guia grátis em português.",
  "capa": {
   "arquivo": "capa.jpg",
   "alt": "Fachada de uma loja Marshalls no Millenia Plaza, em Orlando",
@@ -131,12 +131,142 @@
    "texto": "Fica em Kissimmee, no lado da Disney. Endereço conferido em mapa público (OpenStreetMap) e em lista pública de lojas. Veja o localizador oficial da TJ Maxx.",
    "fonte": "tjmaxx.tjx.com",
    "fonte_url": "https://tjmaxx.tjx.com/"
+  },
+  {
+   "titulo": "Burlington Vineland Rd, Kissimmee",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington Vineland Rd, Kissimmee",
+   "endereco": "2917 Vineland Rd, Kissimmee, FL 34746",
+   "texto": "Perto da região da Disney e da US-192. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/kissimmee/"
+  },
+  {
+   "titulo": "Burlington US-192, Kissimmee",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington US-192, Kissimmee",
+   "endereco": "8035 W Irlo Bronson Memorial Hwy, Suite 150, Kissimmee, FL 34747",
+   "texto": "Na US-192, a avenida dos hotéis perto da Disney. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/kissimmee/"
+  },
+  {
+   "titulo": "Burlington W Osceola Pkwy (2601), Kissimmee",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington W Osceola Pkwy (2601), Kissimmee",
+   "endereco": "2601 W Osceola Pkwy, Kissimmee, FL 34741",
+   "texto": "Em Kissimmee, na Osceola Parkway. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/kissimmee/"
+  },
+  {
+   "titulo": "Burlington W Osceola Pkwy (740), Kissimmee",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington W Osceola Pkwy (740), Kissimmee",
+   "endereco": "740 W Osceola Pkwy, Suite 300, Kissimmee, FL 34741",
+   "texto": "Também na Osceola Parkway, mais perto do centro de Kissimmee. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/kissimmee/"
+  },
+  {
+   "titulo": "Burlington Regency Village, Orlando",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington Regency Village, Orlando",
+   "endereco": "11643 Regency Village Dr, Orlando, FL 32821",
+   "texto": "Na região de Vineland, ao lado da Ross e da Marshalls deste guia. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/orlando/"
+  },
+  {
+   "titulo": "Burlington Winter Garden",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington Winter Garden",
+   "endereco": "3373 Daniels Rd, Winter Garden, FL 34787",
+   "texto": "No Winter Garden Village, a oeste de Orlando. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/winter-garden/"
+  },
+  {
+   "titulo": "Burlington E Colonial Dr, Orlando",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington E Colonial Dr, Orlando",
+   "endereco": "3228 E Colonial Dr, Orlando, FL 32803",
+   "texto": "A leste do centro de Orlando. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/orlando/"
+  },
+  {
+   "titulo": "Burlington Curry Ford Rd, Orlando",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington Curry Ford Rd, Orlando",
+   "endereco": "7382 Curry Ford Rd, Orlando, FL 32822",
+   "texto": "A sudeste de Orlando, a caminho do aeroporto. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/orlando/"
+  },
+  {
+   "titulo": "Burlington S Orange Blossom Trail, Orlando",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington S Orange Blossom Trail, Orlando",
+   "endereco": "8204 S Orange Blossom Trail, Orlando, FL 32809",
+   "texto": "Na Orange Blossom Trail, perto do Florida Mall. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/orlando/"
+  },
+  {
+   "titulo": "Burlington Grand National Dr, Orlando",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Burlington Grand National Dr, Orlando",
+   "endereco": "6870 Grand National Dr, Orlando, FL 32819",
+   "texto": "Na região da International Drive. Rede de desconto com roupas, casacos, calçados e casa. Endereço conferido no site oficial da Burlington.",
+   "fonte": "stores.burlington.com",
+   "fonte_url": "https://stores.burlington.com/fl/orlando/"
   }
  ],
  "faq": [
   {
-   "p": "O que tem no guia Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando?",
-   "r": "O guia traz 9 itens: 3 Nordstrom Rack, 1 Ross, 2 Marshalls e 3 TJ Maxx. Cada um com endereço e link do Google Maps."
+   "p": "O que tem no guia Burlington, Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando?",
+   "r": "O guia traz 19 lojas: 10 Burlington, 3 Nordstrom Rack, 1 Ross, 2 Marshalls e 3 TJ Maxx. Cada uma com endereço e link do Google Maps."
   },
   {
    "p": "O guia é gratuito?",
@@ -149,6 +279,14 @@
   {
    "p": "Existem mais lojas Ross, TJ Maxx e Marshalls?",
    "r": "Sim, existem outras na região. Listamos as que conseguimos conferir. Para ver todas as unidades perto do seu hotel, use os localizadores oficiais: rossstores.com, tjmaxx.tjx.com e marshalls.com."
+  },
+  {
+   "p": "Onde ficam as Burlington em Orlando?",
+   "r": "O guia traz 10 Burlington em Orlando, Kissimmee e Winter Garden, conferidas no site oficial da rede em 21/12/2026. Para ver outras unidades, use o localizador oficial: stores.burlington.com."
+  },
+  {
+   "p": "E a Michael Kors?",
+   "r": "No nosso vídeo da Burlington achamos casacos de marcas como Michael Kors, mas o estoque muda todo dia e não há garantia de marca. Para os outlets com lojas de marca, veja o guia cotacao.floridarentalcar.com.br/dicas/outlets-orlando/."
   },
   {
    "p": "Como garimpar nessas lojas?",
@@ -164,18 +302,18 @@
   },
   {
    "p": "Os endereços estão conferidos?",
-   "r": "Conferidos em fontes públicas em 19/12/2026. Horários e lojas mudam: confirme no site oficial antes de ir."
+   "r": "Conferidos em fontes públicas em 19/12/2026; as Burlington, no site oficial da rede em 21/12/2026. Horários e lojas mudam: confirme no site oficial antes de ir."
   }
  ],
  "publicado": true,
  "indexar": true,
- "conferido_em": "2026-12-19",
+ "conferido_em": "2026-12-21",
  "revisao": {
   "estado": "em_revisao",
   "desde": "2026-12-19"
  },
  "gratis": 2,
- "titulo_seo": "Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando | Florida Rental Car",
- "material": "Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando",
- "resumo": "9 lojas de desconto em Orlando e região com endereço e mapa, e o que saber sobre a Saks Off 5th. Guia grátis em português."
+ "titulo_seo": "Burlington, Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando | Florida Rental Car",
+ "material": "Burlington, Ross, TJ Maxx, Marshalls e Nordstrom Rack em Orlando",
+ "resumo": "19 lojas de desconto em Orlando e região com endereço e mapa, e o que saber sobre a Saks Off 5th. Guia grátis em português."
 }

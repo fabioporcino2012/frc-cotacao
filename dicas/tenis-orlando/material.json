@@ -1,0 +1,208 @@
+{
+ "slug": "tenis-orlando",
+ "campanha": "gatilho_tenis",
+ "titulo": "Tênis em Orlando: Foot Locker, JD Sports, Nike, New Balance e adidas",
+ "descricao": "16 lojas de tênis em Orlando e região (Foot Locker, JD Sports, Nike, New Balance e adidas) com endereço e link do Google Maps, conferidas nos sites oficiais. Guia grátis em português.",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Fachada de uma loja Foot Locker em um shopping, com vitrines de tênis e o letreiro iluminado",
+  "credito": "Harrison Keely / Wikimedia Commons, CC BY 4.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fachada de uma loja Foot Locker em um shopping, com vitrines de tênis e o letreiro iluminado; foto de outro estado, não de Orlando",
+   "conferido_em": "2026-12-21",
+   "por": "conferência manual por visão (Claude Code, 21/12/2026)"
+  }
+ },
+ "itens": [
+  {
+   "titulo": "Foot Locker no Orlando International Premium Outlets",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Foot Locker Orlando International Premium Outlets",
+   "endereco": "4973 International Dr, Suite 3F29, Orlando, FL 32819",
+   "texto": "Foot Locker do outlet da International Drive. É a loja dos nossos vídeos do New Balance 9060 e dos tênis On. No mapa do shopping, procure a loja 3F29.",
+   "fonte": "stores.footlocker.com",
+   "fonte_url": "https://stores.footlocker.com/us/fl/orlando.html"
+  },
+  {
+   "titulo": "JD Sports no Waterford Lakes Town Center",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "JD Sports Waterford Lakes Town Center",
+   "endereco": "657 N Alafaya Trail, Suite P10, Orlando, FL 32828",
+   "texto": "Loja de tênis no Waterford Lakes Town Center, a leste de Orlando, longe da região mais turística. É a loja do nosso vídeo de tênis em sale.",
+   "fonte": "stores.jdsports.com",
+   "fonte_url": "https://stores.jdsports.com/fl/orlando/waterford-lakes-town-center.html"
+  },
+  {
+   "titulo": "JD Sports no Orlando International Premium Outlets",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "JD Sports Orlando International Premium Outlets",
+   "endereco": "4951 International Dr, Orlando, FL 32819",
+   "texto": "Unidade da JD Sports dentro do outlet da International Drive, no mesmo shopping da Foot Locker, da Nike, da New Balance e da adidas.",
+   "fonte": "stores.jdsports.com",
+   "fonte_url": "https://stores.jdsports.com/fl/orlando/orlando-international-premium-outlets.html"
+  },
+  {
+   "titulo": "Nike Factory Store Orlando International",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Nike Factory Store Orlando International",
+   "endereco": "4977 International Dr, #3B-13, Orlando, FL 32819",
+   "texto": "Outlet da Nike no Orlando International Premium Outlets, na International Drive.",
+   "fonte": "nike.com",
+   "fonte_url": "https://www.nike.com/retail/s/nike-factory-store-orlando-international"
+  },
+  {
+   "titulo": "Nike Clearance Store Orlando Marketplace",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Nike Clearance Store Orlando Marketplace",
+   "endereco": "5209 International Dr, Suite A-C, Orlando, FL 32819",
+   "texto": "Clearance (ponta de estoque) da Nike na International Drive, pertinho do Orlando International Premium Outlets.",
+   "fonte": "nike.com",
+   "fonte_url": "https://www.nike.com/retail/s/nike-clearance-store-orlando-marketplace"
+  },
+  {
+   "titulo": "Nike Clearance Store Kissimmee",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Nike Clearance Store Kissimmee",
+   "endereco": "2671 W Osceola Pkwy, Unit B, Kissimmee, FL 34741",
+   "texto": "Clearance da Nike em Kissimmee. É a loja dos nossos vídeos da Nike Clearance.",
+   "fonte": "nike.com",
+   "fonte_url": "https://www.nike.com/retail/s/nike-clearance-store-kissimmee"
+  },
+  {
+   "titulo": "Nike Factory Store Lake Buena Vista",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Nike Factory Store Lake Buena Vista",
+   "endereco": "15609 State Road 535, Orlando, FL 32821",
+   "texto": "Outlet da Nike na região de Lake Buena Vista, perto da Disney. É a loja dos nossos vídeos da Nike Factory Store de Lake Buena Vista.",
+   "fonte": "nike.com",
+   "fonte_url": "https://www.nike.com/retail/s/nike-factory-store-lake-buena-vista"
+  },
+  {
+   "titulo": "Nike Factory Store Orlando Vineland",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Nike Factory Store Orlando Vineland Premium Outlets",
+   "endereco": "8200 Vineland Ave, Suite 600, Orlando, FL 32821",
+   "texto": "Outlet da Nike no Orlando Vineland Premium Outlets, perto da Disney e do SeaWorld.",
+   "fonte": "nike.com",
+   "fonte_url": "https://www.nike.com/retail/s/nike-factory-store-orlando-vineland"
+  },
+  {
+   "titulo": "Nike Factory Store Winter Garden",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Nike Factory Store Winter Garden Village",
+   "endereco": "3041 Daniels Rd, Winter Garden, FL 34787",
+   "texto": "Outlet da Nike no Winter Garden Village, a oeste de Orlando. É a loja dos nossos vídeos da Nike em Winter Garden.",
+   "fonte": "nike.com",
+   "fonte_url": "https://www.nike.com/retail/directory/united-states/florida"
+  },
+  {
+   "titulo": "Nike Factory Store Waterford Lakes",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "Nike Factory Store Waterford Lakes",
+   "endereco": "481 N Alafaya Trail, Orlando, FL 32828",
+   "texto": "Outlet da Nike a leste de Orlando, na mesma região da JD Sports do Waterford Lakes.",
+   "fonte": "nike.com",
+   "fonte_url": "https://www.nike.com/retail/directory/united-states/florida"
+  },
+  {
+   "titulo": "New Balance Factory Store Orlando International",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "New Balance Factory Store Orlando International Premium Outlets",
+   "endereco": "4953 International Dr, Suite 2A-08, Orlando, FL 32819",
+   "texto": "Outlet da New Balance no Orlando International Premium Outlets, na International Drive.",
+   "fonte": "stores.newbalance.com",
+   "fonte_url": "https://stores.newbalance.com/orlandointernational"
+  },
+  {
+   "titulo": "New Balance Factory Store Orlando Marketplace",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "New Balance Factory Store Orlando Outlet Marketplace",
+   "endereco": "5263 International Dr, Orlando, FL 32819",
+   "texto": "Fica no Orlando Outlet Marketplace, na International Drive. É a loja do nosso vídeo da New Balance.",
+   "fonte": "stores.newbalance.com",
+   "fonte_url": "https://stores.newbalance.com/fl/orlando"
+  },
+  {
+   "titulo": "New Balance Factory Store Vineland",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "New Balance Factory Store Vineland",
+   "endereco": "8174 Vineland Ave, Suite 1537, Orlando, FL 32821",
+   "texto": "Outlet da New Balance na região do Orlando Vineland Premium Outlets, perto da Disney.",
+   "fonte": "stores.newbalance.com",
+   "fonte_url": "https://stores.newbalance.com/orlandovineland"
+  },
+  {
+   "titulo": "adidas Outlet Store Orlando International",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "adidas Outlet Store Orlando International Premium Outlets",
+   "endereco": "4951 International Dr, Orlando, FL 32819",
+   "texto": "Outlet da adidas no Orlando International Premium Outlets. O endereço é o do shopping: procure a loja no mapa do outlet.",
+   "fonte": "premiumoutlets.com",
+   "fonte_url": "https://www.premiumoutlets.com/outlet/orlando-international/stores/adidas-outlet-store"
+  },
+  {
+   "titulo": "adidas Outlet Store Orlando Vineland",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "adidas Outlet Store Orlando Vineland Premium Outlets",
+   "endereco": "8200 Vineland Ave, Orlando, FL 32821",
+   "texto": "Outlet da adidas no Orlando Vineland Premium Outlets, perto da Disney. O endereço é o do shopping: procure a loja no mapa do outlet.",
+   "fonte": "premiumoutlets.com",
+   "fonte_url": "https://www.premiumoutlets.com/outlet/orlando-vineland/stores/adidas-outlet-store"
+  },
+  {
+   "titulo": "adidas no Orlando Outlet Marketplace",
+   "foto": "", "alt": "", "credito": "", "visao": null, "quando": "",
+   "local": "adidas Orlando Outlet Marketplace",
+   "endereco": "5269 International Dr, Orlando, FL 32819",
+   "texto": "O diretório oficial do Orlando Outlet Marketplace lista a adidas entre as marcas do centro. É a loja dos nossos vídeos da adidas. O endereço é o do centro.",
+   "fonte": "simon.com",
+   "fonte_url": "https://www.simon.com/brands/center/orlando-outlet-marketplace"
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia Tênis em Orlando: Foot Locker, JD Sports, Nike, New Balance e adidas?",
+   "r": "O guia traz 16 lojas: 1 Foot Locker, 2 JD Sports, 7 Nike, 3 New Balance e 3 adidas. Cada uma com endereço e link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "Qual a diferença entre Factory Store, Outlet e Clearance?",
+   "r": "Factory Store e Outlet são as lojas de ponta de estoque das próprias marcas, com coleções passadas e preços menores. Clearance é a liquidação, com descontos maiores e menos opções de tamanho. O estoque muda todo dia."
+  },
+  {
+   "p": "Quais lojas ficam mais perto da Disney?",
+   "r": "As da região de Lake Buena Vista e Vineland: Nike Factory Store Lake Buena Vista, Nike Factory Store Orlando Vineland, New Balance Factory Store Vineland e a adidas do Orlando Vineland Premium Outlets."
+  },
+  {
+   "p": "Dá para ver várias lojas no mesmo passeio?",
+   "r": "Sim. Na International Drive ficam a Foot Locker, a JD Sports, a Nike, a New Balance e a adidas do Orlando International Premium Outlets e, bem perto, a Nike Clearance, a New Balance e a adidas do Orlando Outlet Marketplace."
+  },
+  {
+   "p": "E o tênis On?",
+   "r": "Temos um guia só de On: cotacao.floridarentalcar.com.br/dicas/tenis-on-orlando/. Nos nossos vídeos também achamos On na Foot Locker do outlet da International Drive e na JD Sports do Waterford Lakes, mas o estoque muda."
+  },
+  {
+   "p": "Preciso de carro?",
+   "r": "Na prática, sim: as lojas ficam em regiões diferentes (International Drive, Vineland, Kissimmee, Winter Garden e Waterford Lakes). Com carro alugado você junta várias paradas no mesmo dia e leva as sacolas no porta-malas."
+  },
+  {
+   "p": "Os endereços estão conferidos?",
+   "r": "Conferidos nos sites oficiais das marcas e dos shoppings em 21/12/2026. Horários, lojas e estoque mudam: confirme no site oficial antes de ir."
+  }
+ ],
+ "publicado": true,
+ "indexar": true,
+ "conferido_em": "2026-12-21",
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-21"
+ },
+ "gratis": 2,
+ "titulo_seo": "Tênis em Orlando: Foot Locker, JD Sports, Nike, New Balance e adidas | Florida Rental Car",
+ "material": "Tênis em Orlando: Foot Locker, JD Sports, Nike, New Balance e adidas",
+ "resumo": "16 lojas de tênis em Orlando e região com endereço e mapa: Foot Locker, JD Sports, Nike, New Balance e adidas. Guia grátis em português."
+}
