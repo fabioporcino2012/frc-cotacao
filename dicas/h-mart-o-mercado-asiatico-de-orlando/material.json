@@ -1,0 +1,58 @@
+{
+ "slug": "h-mart-o-mercado-asiatico-de-orlando",
+ "publicado": true,
+ "indexar": true,
+ "campanha": "endereco",
+ "palavra": "ENDEREÇO",
+ "clickup": "17tya5197va",
+ "material": "H Mart, o mercado asiático de Orlando",
+ "titulo": "H Mart, o mercado asiático de Orlando",
+ "titulo_seo": "H Mart, o mercado asiático de Orlando | Florida Rental Car",
+ "descricao": "Doces, ramens, snacks, skincare coreano e praça de alimentação coreana. Todo dia, das 9h às 22h.",
+ "resumo": "Doces, ramens, snacks, skincare coreano e praça de alimentação coreana. Todo dia, das 9h às 22h.",
+ "conferido_em": "2026-12-22",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "alt": "Fachada da loja H Mart com o letreiro visível, faixa de inauguração e fila de pessoas na entrada.",
+  "credito": "Connor J Williams, CC BY 2.0",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fachada da loja H Mart com o letreiro visível, faixa de inauguração e fila de pessoas na entrada.",
+   "motivo": "",
+   "conferido_em": "2026-12-22",
+   "por": "visão automática (frc-claude-bot)"
+  }
+ },
+ "revisao": {
+  "estado": "em_revisao",
+  "desde": "2026-12-22"
+ },
+ "gratis": 1,
+ "itens": [
+  {
+   "titulo": "H Mart Orlando",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "H Mart Orlando",
+   "endereco": "7501 W Colonial Drive, Orlando, FL 32818",
+   "texto": "Praça de alimentação das 10h30 às 21h."
+  }
+ ],
+ "faq": [
+  {
+   "p": "O que tem no guia H Mart, o mercado asiático de Orlando?",
+   "r": "O guia traz 1 lugar: H Mart Orlando. Cada um com o endereço e o link do Google Maps."
+  },
+  {
+   "p": "O guia é gratuito?",
+   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+  },
+  {
+   "p": "O que preciso saber antes de ir?",
+   "r": "Preços, modelos e estoque mudam. Confira na loja antes de ir."
+  }
+ ]
+}
