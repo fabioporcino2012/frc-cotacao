@@ -1,8 +1,8 @@
 {
  "slug": "costco-walmart-orlando",
  "campanha": "comente_costco",
- "titulo": "Costco e Walmart em Orlando: endereços e dicas",
- "descricao": "4 Costco e 3 Walmart Supercenter em Orlando e região, com endereço, link do Google Maps e como funciona o cartão de sócio. Guia grátis em português.",
+ "titulo": "Costco, Walmart, Target e Publix em Orlando",
+ "descricao": "4 Costco, 3 Walmart, 4 Target e 3 Publix em Orlando e região, com endereço, link do Google Maps e como funciona o cartão de sócio. Guia grátis em português.",
  "capa": {
   "arquivo": "capa.jpg",
   "alt": "Letreiro de uma loja Walmart em Orlando",
@@ -105,12 +105,97 @@
    "texto": "Fica em Kissimmee, no lado da Disney. Endereço conferido em mapa público (OpenStreetMap) e em resultado de busca do walmart.com. Confirme na página da loja antes de ir.",
    "fonte": "walmart.com",
    "fonte_url": "https://www.walmart.com/store/5420-kissimmee-fl"
+  },
+  {
+   "titulo": "Target Millenia",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Target Millenia",
+   "endereco": "4750 Millenia Plaza Way, Orlando, FL 32839",
+   "texto": "Loja Target com seções de roupas, casa, brinquedos, beleza e mercado. Endereço conferido no localizador oficial da Target.",
+   "fonte": "target.com",
+   "fonte_url": "https://www.target.com/sl/orlando-millenia/1518"
+  },
+  {
+   "titulo": "Target Orlando Sand Lake Rd",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Target Orlando Sand Lake Rd",
+   "endereco": "880 Sand Lake Rd, Orlando, FL 32809",
+   "texto": "Loja Target com seções de roupas, casa, brinquedos, beleza e mercado. Endereço conferido no localizador oficial da Target.",
+   "fonte": "target.com",
+   "fonte_url": "https://www.target.com/sl/orlando-sand-lake-rd/650"
+  },
+  {
+   "titulo": "Target Orlando Vineland",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Target Orlando Vineland",
+   "endereco": "11619 Daryl Carter Pkwy, Orlando, FL 32821",
+   "texto": "Loja Target com seções de roupas, casa, brinquedos, beleza e mercado. Endereço conferido no localizador oficial da Target.",
+   "fonte": "target.com",
+   "fonte_url": "https://www.target.com/sl/orlando-vineland/3354"
+  },
+  {
+   "titulo": "Target Kissimmee West",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Target Kissimmee West",
+   "endereco": "4795 W Irlo Bronson Memorial Hwy, Kissimmee, FL 34746",
+   "texto": "Loja Target com seções de roupas, casa, brinquedos, beleza e mercado. Endereço conferido no localizador oficial da Target.",
+   "fonte": "target.com",
+   "fonte_url": "https://www.target.com/sl/kissimmee-west/1918"
+  },
+  {
+   "titulo": "Publix — The Marketplace at Dr. Phillips",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Publix — The Marketplace at Dr. Phillips",
+   "endereco": "7524 Dr Phillips Blvd, Orlando, FL 32819",
+   "texto": "Supermercado aberto ao público. Endereço conferido no site publix.com."
+  },
+  {
+   "titulo": "Publix — Lake Cay Commons",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Publix — Lake Cay Commons",
+   "endereco": "9930 Universal Blvd, Orlando, FL 32819",
+   "texto": "Supermercado aberto ao público. Endereço conferido no site publix.com."
+  },
+  {
+   "titulo": "Publix — Plaza Venezia",
+   "foto": "",
+   "alt": "",
+   "credito": "",
+   "visao": null,
+   "quando": "",
+   "local": "Publix — Plaza Venezia",
+   "endereco": "7640 W Sand Lake Rd, Orlando, FL 32819",
+   "texto": "Supermercado aberto ao público. Endereço conferido no site publix.com."
   }
  ],
  "faq": [
   {
-   "p": "O que tem no guia Costco e Walmart em Orlando?",
-   "r": "O guia traz 7 itens: 4 Costco e 3 Walmart Supercenter. Cada um com endereço e link do Google Maps."
+   "p": "O que tem no guia Costco, Walmart, Target e Publix em Orlando?",
+   "r": "O guia traz 14 lugares: 4 Costco, 3 Walmart Supercenter, 4 Target e 3 Publix. Cada um com endereço e link do Google Maps."
   },
   {
    "p": "O guia é gratuito?",
@@ -142,18 +227,18 @@
   },
   {
    "p": "Os endereços estão conferidos?",
-   "r": "Conferidos em fontes públicas em 19/12/2026. Horários e lojas mudam: confirme no site oficial antes de ir."
+   "r": "Conferidos em fontes públicas em 19 e 22/12/2026. Horários e lojas mudam: confirme no site oficial antes de ir."
   }
  ],
  "publicado": true,
  "indexar": true,
- "conferido_em": "2026-12-19",
+ "conferido_em": "2026-12-22",
  "revisao": {
   "estado": "em_revisao",
   "desde": "2026-12-19"
  },
  "gratis": 2,
- "titulo_seo": "Costco e Walmart em Orlando: endereços e dicas | Florida Rental Car",
- "material": "Costco e Walmart em Orlando: endereços e dicas",
- "resumo": "4 Costco e 3 Walmart Supercenter em Orlando e região, com endereço, mapa e como funciona o cartão de sócio. Guia grátis em português."
+ "titulo_seo": "Costco, Walmart, Target e Publix em Orlando | Florida Rental Car",
+ "material": "Costco, Walmart, Target e Publix em Orlando",
+ "resumo": "4 Costco, 3 Walmart Supercenter, 4 Target e 3 Publix em Orlando e região, com endereço, mapa e como funciona o cartão de sócio. Guia grátis em português."
 }
