@@ -1,179 +1,180 @@
 {
- "palavra": "NATAL",
- "slug": "natal-orlando",
- "publicado": true,
- "indexar": true,
- "campanha": "natal-2026",
- "material": "Guia de Natal em Orlando 2026",
- "titulo": "Eventos gratuitos de Natal em Orlando 2026",
- "titulo_seo": "Eventos gratuitos de Natal em Orlando 2026 | Florida Rental Car",
- "descricao": "Guia com 7 programas de Natal de graça em Orlando e região: datas, horários, endereço com mapa e fonte oficial. PDF grátis em português.",
- "resumo": "Luzes, neve e filme ao ar livre sem pagar ingresso. Só o que ainda dá tempo de ver.",
- "conferido_em": "2026-12-17",
- "capa": {
-  "arquivo": "capa.jpg",
-  "alt": "Árvore de Natal gigante no Lake Eola Park, em Orlando, entre palmeiras e soldados quebra-nozes",
-  "credito": "Michael Rivera / Wikimedia Commons, CC BY-SA 4.0",
-  "visao": {
-   "aprovada": true,
-   "mostra": "Árvore de Natal gigante no Lake Eola Park, em Orlando, entre palmeiras e soldados quebra-nozes",
-   "conferido_em": "2026-12-18",
-   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+  "palavra": "NATAL",
+  "slug": "natal-orlando",
+  "publicado": true,
+  "indexar": true,
+  "campanha": "natal-2026",
+  "material": "Guia de Natal em Orlando 2026",
+  "titulo": "Eventos gratuitos de Natal em Orlando 2026",
+  "titulo_seo": "Eventos gratuitos de Natal em Orlando 2026 | Florida Rental Car",
+  "descricao": "Guia com 7 programas de Natal de graça em Orlando e região: datas, horários, endereço com mapa e fonte oficial. PDF grátis em português.",
+  "resumo": "Luzes, neve e filme ao ar livre sem pagar ingresso. Só o que ainda dá tempo de ver.",
+  "conferido_em": "2026-12-17",
+  "capa": {
+    "arquivo": "capa.jpg",
+    "alt": "Árvore de Natal gigante no Lake Eola Park, em Orlando, entre palmeiras e soldados quebra-nozes",
+    "credito": "Michael Rivera / Wikimedia Commons, CC BY-SA 4.0",
+    "visao": {
+      "aprovada": true,
+      "mostra": "Árvore de Natal gigante no Lake Eola Park, em Orlando, entre palmeiras e soldados quebra-nozes",
+      "conferido_em": "2026-12-18",
+      "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+    }
+  },
+  "gratis": 2,
+  "itens": [
+    {
+      "titulo": "Frontyard Holiday Festival",
+      "foto": "fotos/frontyard.jpg",
+      "credito": "Connor J. Williams, CC BY 2.0",
+      "quando": "Até 31/12/2026. Seg. a sex. das 17h às 22h, sáb. e dom. das 14h às 22h. Fechado em 24 e 25/12.",
+      "local": "Seneff Arts Plaza, Dr. Phillips Center",
+      "endereco": "445 S Magnolia Ave, Orlando, FL 32801",
+      "texto": "Shows, filmes, fogueiras e neve à noite na praça do teatro principal de Orlando. A entrada é gratuita; comidas e bebidas são pagas à parte.",
+      "fonte": "Dr. Phillips Center",
+      "fonte_url": "https://www.drphillipscenter.org/frontyard-holiday-festival-n1xf",
+      "alt": "Seneff Arts Plaza com o prédio de vidro, gramado e palmeiras",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Seneff Arts Plaza com o prédio de vidro, gramado e palmeiras",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      }
+    },
+    {
+      "titulo": "Show da árvore de Natal no Lake Eola",
+      "foto": "fotos/lakeeola.jpg",
+      "credito": "Michael Rivera, CC BY-SA 4.0",
+      "quando": "Todas as noites até 6/1/2027, às 17h45, 18h45, 19h45, 20h45 e 21h45.",
+      "local": "Lake Eola Park",
+      "endereco": "195 N Rosalind Ave, Orlando, FL 32801",
+      "texto": "Show de luz e música em uma árvore gigante no parque do cartão-postal do centro. Dá para chegar, ver uma sessão e jantar ali perto.",
+      "fonte": "City of Orlando",
+      "fonte_url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
+      "alt": "Árvore de Natal gigante no Lake Eola entre palmeiras e soldados quebra-nozes",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Árvore de Natal gigante no Lake Eola entre palmeiras e soldados quebra-nozes",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      }
+    },
+    {
+      "titulo": "Filme A Christmas Story ao ar livre",
+      "foto": "fotos/filme.jpg",
+      "credito": "Miosotis Jade, CC BY-SA 4.0",
+      "quando": "Sábado, 19/12/2026, das 19h às 21h.",
+      "local": "Lake Eola Park, East Lawn",
+      "endereco": "512 E Washington St, Orlando, FL 32801",
+      "texto": "Cinema de graça no gramado, de frente para o lago. Leve cobertor ou cadeira e chegue cedo para ver o Papai Noel na Eola House.",
+      "fonte": "Downtown Orlando",
+      "fonte_url": "https://www.downtownorlando.com/Fun/Events/Holiday-Movies-at-Lake-Eola-Park-A-Christmas-Story",
+      "alt": "Horizonte de Orlando iluminado ao entardecer, refletido no Lake Eola",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Horizonte de Orlando iluminado ao entardecer, refletido no Lake Eola",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      }
+    },
+    {
+      "titulo": "Christmas Tree Stroll no Disney Springs",
+      "foto": "fotos/disney.jpg",
+      "credito": "davidaug / Flickr, CC BY 2.0",
+      "quando": "Até 3/1/2027, ou enquanto durar o material.",
+      "local": "Disney Springs",
+      "endereco": "1486 East Buena Vista Drive, Lake Buena Vista, FL 32830",
+      "texto": "Vinte árvores de Natal temáticas espalhadas pelo complexo, sem precisar de ingresso de parque. O mapa é gratuito e tem surpresa para quem acha todas.",
+      "fonte": "Disney Springs",
+      "fonte_url": "https://www.disneysprings.com/entertainment/christmas-tree-stroll/",
+      "alt": "Árvore de Natal ao fundo, com palmeiras e céu azul",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Árvore de Natal ao fundo, com palmeiras e céu azul",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      }
+    },
+    {
+      "titulo": "Neve em Celebration (Now Snowing)",
+      "foto": "fotos/celebration.jpg",
+      "credito": "Joe Shlabotnik / Flickr, CC BY 2.0",
+      "quando": "Todas as noites até 31/12/2026. Neve às 18h, 19h, 20h e 21h.",
+      "local": "Celebration Town Center",
+      "endereco": "Market Street, Celebration, FL 34747",
+      "texto": "Neve artificial na rua principal da cidadezinha criada pela Disney. A neve e o estacionamento são gratuitos; patinação, passeios e foto com o Papai Noel são pagos. De segunda a quinta costuma ser mais vazio.",
+      "fonte": "Celebration Town Center",
+      "fonte_url": "https://celebrationtowncenter.com/events/",
+      "alt": "Rua e prédios no centro de Celebration",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Rua e prédios no centro de Celebration",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      }
+    },
+    {
+      "titulo": "Holiday Nights no Sunset Walk",
+      "foto": "fotos/sunset.jpg",
+      "credito": "Michel Curi / Flickr, CC BY 2.0",
+      "quando": "Todas as noites até 25/12/2026, das 18h às 22h. A árvore acende às 18h30.",
+      "local": "Promenade at Sunset Walk",
+      "endereco": "3251 Margaritaville Blvd, Kissimmee, FL 34747",
+      "texto": "Árvore animada de 12 metros, neve, música ao vivo e Papai Noel em algumas noites. Entrada e estacionamento gratuitos; o trenzinho custa US$ 8 por pessoa.",
+      "fonte": "Sunset Walk",
+      "fonte_url": "https://sunsetwalk.com/events/holiday-nights/",
+      "alt": "Praça do Sunset Walk à noite, com poltronas e luzes de Natal",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Praça do Sunset Walk à noite, com poltronas e luzes de Natal",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      }
+    },
+    {
+      "titulo": "Neve no ICON Park",
+      "foto": "fotos/icon.jpg",
+      "credito": "Wikimedia Commons (Orlando Eye), CC BY-SA 4.0",
+      "quando": "Todas as noites até 30/12/2026, das 19h às 20h.",
+      "local": "ICON Park, International Drive",
+      "endereco": "8375 International Dr, Orlando, FL 32819",
+      "texto": "Neve artificial aos pés da roda-gigante de Orlando. Passear pelo ICON Park não tem ingresso; a roda-gigante e as atrações são pagas.",
+      "fonte": "ICON Park",
+      "fonte_url": "https://iconparkorlando.com/events/",
+      "alt": "Roda-gigante do ICON Park iluminada à noite",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Roda-gigante do ICON Park iluminada à noite",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "p": "Quais eventos de Natal são gratuitos em Orlando em 2026?",
+      "r": "Há pelo menos sete programas de entrada gratuita: Frontyard Holiday Festival, show da árvore no Lake Eola, filme A Christmas Story no Lake Eola (19/12), Christmas Tree Stroll no Disney Springs, Now Snowing em Celebration, Holiday Nights no Sunset Walk e Snow at The Park no ICON Park."
+    },
+    {
+      "p": "Onde ver neve de graça perto de Orlando em dezembro?",
+      "r": "Em Celebration (Market Street, às 18h, 19h, 20h e 21h até 31/12/2026), no Promenade at Sunset Walk em Kissimmee (todas as noites até 25/12) e no ICON Park, na International Drive (das 19h às 20h até 30/12). A neve é artificial."
+    },
+    {
+      "p": "Qual o horário do Frontyard Holiday Festival?",
+      "r": "De 16 a 31/12/2026 funciona de segunda a sexta das 17h às 22h e aos sábados e domingos das 14h às 22h. Fecha nos dias 24 e 25 de dezembro. A entrada é gratuita."
+    },
+    {
+      "p": "O que é pago nesses eventos?",
+      "r": "A entrada é gratuita, mas há extras pagos, como comidas e bebidas, patinação, trenzinho, atrações e fotos com o Papai Noel. Confira também o custo do estacionamento antes de ir."
+    },
+    {
+      "p": "Preciso de carro para ver o Natal em Orlando?",
+      "r": "Os eventos ficam em lugares diferentes: centro de Orlando, International Drive, Lake Buena Vista, Celebration e Kissimmee. Com carro alugado dá para ir de um ao outro no seu horário. A Florida Rental Car atende em português pelo WhatsApp +1 407 458 6695."
+    }
+  ],
+  "revisao": {
+    "estado": "revisada",
+    "por": "Alciara",
+    "em": "2026-12-22"
   }
- },
- "gratis": 2,
- "itens": [
-  {
-   "titulo": "Frontyard Holiday Festival",
-   "foto": "fotos/frontyard.jpg",
-   "credito": "Connor J. Williams, CC BY 2.0",
-   "quando": "Até 31/12/2026. Seg. a sex. das 17h às 22h, sáb. e dom. das 14h às 22h. Fechado em 24 e 25/12.",
-   "local": "Seneff Arts Plaza, Dr. Phillips Center",
-   "endereco": "445 S Magnolia Ave, Orlando, FL 32801",
-   "texto": "Shows, filmes, fogueiras e neve à noite na praça do teatro principal de Orlando. A entrada é gratuita; comidas e bebidas são pagas à parte.",
-   "fonte": "Dr. Phillips Center",
-   "fonte_url": "https://www.drphillipscenter.org/frontyard-holiday-festival-n1xf",
-   "alt": "Seneff Arts Plaza com o prédio de vidro, gramado e palmeiras",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Seneff Arts Plaza com o prédio de vidro, gramado e palmeiras",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
-  },
-  {
-   "titulo": "Show da árvore de Natal no Lake Eola",
-   "foto": "fotos/lakeeola.jpg",
-   "credito": "Michael Rivera, CC BY-SA 4.0",
-   "quando": "Todas as noites até 6/1/2027, às 17h45, 18h45, 19h45, 20h45 e 21h45.",
-   "local": "Lake Eola Park",
-   "endereco": "195 N Rosalind Ave, Orlando, FL 32801",
-   "texto": "Show de luz e música em uma árvore gigante no parque do cartão-postal do centro. Dá para chegar, ver uma sessão e jantar ali perto.",
-   "fonte": "City of Orlando",
-   "fonte_url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
-   "alt": "Árvore de Natal gigante no Lake Eola entre palmeiras e soldados quebra-nozes",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Árvore de Natal gigante no Lake Eola entre palmeiras e soldados quebra-nozes",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
-  },
-  {
-   "titulo": "Filme A Christmas Story ao ar livre",
-   "foto": "fotos/filme.jpg",
-   "credito": "Miosotis Jade, CC BY-SA 4.0",
-   "quando": "Sábado, 19/12/2026, das 19h às 21h.",
-   "local": "Lake Eola Park, East Lawn",
-   "endereco": "512 E Washington St, Orlando, FL 32801",
-   "texto": "Cinema de graça no gramado, de frente para o lago. Leve cobertor ou cadeira e chegue cedo para ver o Papai Noel na Eola House.",
-   "fonte": "Downtown Orlando",
-   "fonte_url": "https://www.downtownorlando.com/Fun/Events/Holiday-Movies-at-Lake-Eola-Park-A-Christmas-Story",
-   "alt": "Horizonte de Orlando iluminado ao entardecer, refletido no Lake Eola",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Horizonte de Orlando iluminado ao entardecer, refletido no Lake Eola",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
-  },
-  {
-   "titulo": "Christmas Tree Stroll no Disney Springs",
-   "foto": "fotos/disney.jpg",
-   "credito": "davidaug / Flickr, CC BY 2.0",
-   "quando": "Até 3/1/2027, ou enquanto durar o material.",
-   "local": "Disney Springs",
-   "endereco": "1486 East Buena Vista Drive, Lake Buena Vista, FL 32830",
-   "texto": "Vinte árvores de Natal temáticas espalhadas pelo complexo, sem precisar de ingresso de parque. O mapa é gratuito e tem surpresa para quem acha todas.",
-   "fonte": "Disney Springs",
-   "fonte_url": "https://www.disneysprings.com/entertainment/christmas-tree-stroll/",
-   "alt": "Árvore de Natal ao fundo, com palmeiras e céu azul",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Árvore de Natal ao fundo, com palmeiras e céu azul",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
-  },
-  {
-   "titulo": "Neve em Celebration (Now Snowing)",
-   "foto": "fotos/celebration.jpg",
-   "credito": "Joe Shlabotnik / Flickr, CC BY 2.0",
-   "quando": "Todas as noites até 31/12/2026. Neve às 18h, 19h, 20h e 21h.",
-   "local": "Celebration Town Center",
-   "endereco": "Market Street, Celebration, FL 34747",
-   "texto": "Neve artificial na rua principal da cidadezinha criada pela Disney. A neve e o estacionamento são gratuitos; patinação, passeios e foto com o Papai Noel são pagos. De segunda a quinta costuma ser mais vazio.",
-   "fonte": "Celebration Town Center",
-   "fonte_url": "https://celebrationtowncenter.com/events/",
-   "alt": "Rua e prédios no centro de Celebration",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Rua e prédios no centro de Celebration",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
-  },
-  {
-   "titulo": "Holiday Nights no Sunset Walk",
-   "foto": "fotos/sunset.jpg",
-   "credito": "Michel Curi / Flickr, CC BY 2.0",
-   "quando": "Todas as noites até 25/12/2026, das 18h às 22h. A árvore acende às 18h30.",
-   "local": "Promenade at Sunset Walk",
-   "endereco": "3251 Margaritaville Blvd, Kissimmee, FL 34747",
-   "texto": "Árvore animada de 12 metros, neve, música ao vivo e Papai Noel em algumas noites. Entrada e estacionamento gratuitos; o trenzinho custa US$ 8 por pessoa.",
-   "fonte": "Sunset Walk",
-   "fonte_url": "https://sunsetwalk.com/events/holiday-nights/",
-   "alt": "Praça do Sunset Walk à noite, com poltronas e luzes de Natal",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Praça do Sunset Walk à noite, com poltronas e luzes de Natal",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
-  },
-  {
-   "titulo": "Neve no ICON Park",
-   "foto": "fotos/icon.jpg",
-   "credito": "Wikimedia Commons (Orlando Eye), CC BY-SA 4.0",
-   "quando": "Todas as noites até 30/12/2026, das 19h às 20h.",
-   "local": "ICON Park, International Drive",
-   "endereco": "8375 International Dr, Orlando, FL 32819",
-   "texto": "Neve artificial aos pés da roda-gigante de Orlando. Passear pelo ICON Park não tem ingresso; a roda-gigante e as atrações são pagas.",
-   "fonte": "ICON Park",
-   "fonte_url": "https://iconparkorlando.com/events/",
-   "alt": "Roda-gigante do ICON Park iluminada à noite",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Roda-gigante do ICON Park iluminada à noite",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   }
-  }
- ],
- "faq": [
-  {
-   "p": "Quais eventos de Natal são gratuitos em Orlando em 2026?",
-   "r": "Há pelo menos sete programas de entrada gratuita: Frontyard Holiday Festival, show da árvore no Lake Eola, filme A Christmas Story no Lake Eola (19/12), Christmas Tree Stroll no Disney Springs, Now Snowing em Celebration, Holiday Nights no Sunset Walk e Snow at The Park no ICON Park."
-  },
-  {
-   "p": "Onde ver neve de graça perto de Orlando em dezembro?",
-   "r": "Em Celebration (Market Street, às 18h, 19h, 20h e 21h até 31/12/2026), no Promenade at Sunset Walk em Kissimmee (todas as noites até 25/12) e no ICON Park, na International Drive (das 19h às 20h até 30/12). A neve é artificial."
-  },
-  {
-   "p": "Qual o horário do Frontyard Holiday Festival?",
-   "r": "De 16 a 31/12/2026 funciona de segunda a sexta das 17h às 22h e aos sábados e domingos das 14h às 22h. Fecha nos dias 24 e 25 de dezembro. A entrada é gratuita."
-  },
-  {
-   "p": "O que é pago nesses eventos?",
-   "r": "A entrada é gratuita, mas há extras pagos, como comidas e bebidas, patinação, trenzinho, atrações e fotos com o Papai Noel. Confira também o custo do estacionamento antes de ir."
-  },
-  {
-   "p": "Preciso de carro para ver o Natal em Orlando?",
-   "r": "Os eventos ficam em lugares diferentes: centro de Orlando, International Drive, Lake Buena Vista, Celebration e Kissimmee. Com carro alugado dá para ir de um ao outro no seu horário. A Florida Rental Car atende em português pelo WhatsApp +1 407 458 6695."
-  }
- ],
- "revisao": {
-  "estado": "em_revisao",
-  "desde": "2026-12-18"
- }
 }
