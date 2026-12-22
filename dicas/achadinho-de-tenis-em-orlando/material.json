@@ -12,10 +12,16 @@
  "resumo": "A loja de ponta de estoque da Foot Locker tem várias marcas e modelos pra garimpar!",
  "conferido_em": "2026-12-22",
  "capa": {
-  "arquivo": "capa.png",
-  "alt": "Florida Rental Car: Achadinho de tênis em Orlando",
-  "credito": "Arte Florida Rental Car",
-  "padrao": true
+  "arquivo": "capa.jpg",
+  "alt": "Fachada de uma loja Foot Locker com o nome visível (foto ilustrativa)",
+  "credito": "Tdorante10 / Wikimedia Commons, CC BY-SA 4.0, foto recortada",
+  "visao": {
+   "aprovada": true,
+   "mostra": "Fachada de uma loja Foot Locker com o nome visível, com carros estacionados em frente e uma pessoa passando no canto.",
+   "motivo": "",
+   "conferido_em": "2026-12-22",
+   "por": "visão automática (frc-claude-bot)"
+  }
  },
  "revisao": {
   "estado": "em_revisao",
