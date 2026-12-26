@@ -176,6 +176,44 @@
     .chat{padding-bottom:90px;}
   }
 </style>
+<script>
+/* Aviso de erro dos sites de cliente FRC -> Sentry (um ambiente por site, ex.: site-checkout).
+   Envia só: site, tipo do erro, arquivo, linha e coluna. Nunca mensagem, endereço da
+   página, parâmetros, console, clique, IP do usuário ou dado digitado. */
+(function (w) {
+  var DSN = "https://2fbb34d6c7e1447dd9fc9515dcbe34dd@o4511397746376704.ingest.us.sentry.io/4511397759746048", SITE = "site-cotacao";
+  var m = /^https:\/\/([0-9a-f]+)@([^\/]+)\/(\d+)$/.exec(DSN);
+  if (!m || !w.fetch) return;
+  var url = "https://" + m[2] + "/api/" + m[3] + "/envelope/?sentry_version=7&sentry_key=" + m[1];
+  var vistos = {}, total = 0;
+  var TIPOS = /^(Error|TypeError|ReferenceError|SyntaxError|RangeError|URIError|EvalError|AbortError|NetworkError)$/;
+  // Só nome de arquivo .js; qualquer outro trecho do endereço (pode ter código de reserva) vira "pagina".
+  function arquivo(f) { var a = String(f || "").split(/[?#]/)[0].split("/").pop(); return /^[A-Za-z0-9_.-]{1,80}\.m?js$/.test(a) ? a : "pagina"; }
+  function enviar(erro, f, linha, col) {
+    try {
+      var tipo = erro && TIPOS.test(erro.name) ? erro.name : "Error";
+      if (!f && erro && erro.stack) {
+        var s = /(https?:\/\/[^\s)]+):(\d+):(\d+)/.exec(erro.stack);
+        if (s) { f = s[1]; linha = +s[2]; col = +s[3]; }
+      }
+      var a = arquivo(f), chave = tipo + a + linha;
+      if (vistos[chave] || total >= 3) return;
+      vistos[chave] = 1; total++;
+      var id = "";
+      while (id.length < 32) id += Math.floor(Math.random() * 16).toString(16);
+      var ev = { event_id: id, timestamp: Date.now() / 1000, platform: "javascript", level: "error", environment: SITE,
+        sdk: { name: "frc.sites", version: "1.0.0", settings: { infer_ip: "never" } },
+        fingerprint: [SITE, tipo, a, String(linha || 0)],
+        exception: { values: [{ type: tipo, value: SITE + " " + a + ":" + (linha || 0),
+          stacktrace: { frames: [{ filename: a, lineno: linha || 0, colno: col || 0 }] } }] } };
+      w.fetch(url, { method: "POST", keepalive: true, referrerPolicy: "origin", credentials: "omit",
+        body: JSON.stringify({ event_id: id }) + "\n" + JSON.stringify({ type: "event" }) + "\n" + JSON.stringify(ev) }).catch(function () {});
+    } catch (e) {}
+  }
+  w.addEventListener("error", function (e) { if (e && (e.error || e.filename)) enviar(e.error, e.filename, e.lineno, e.colno); });
+  w.addEventListener("unhandledrejection", function (e) { enviar(e && e.reason, "", 0, 0); });
+})(window);
+</script>
 </head>
 <body>
 
